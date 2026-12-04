@@ -6,11 +6,11 @@ Automated visual snapshots captured by the E2E verification workflow in [`othori
 
 | Field | Value |
 | :--- | :--- |
-| **Source Commit** | [`10a4549`](https://github.com/othorizon/yapper/commit/10a45495635c5e387ae89b12cdd050f1a684b47a) (`10a45495635c5e387ae89b12cdd050f1a684b47a`) |
+| **Source Commit** | [`cb46dcf`](https://github.com/othorizon/yapper/commit/cb46dcf36d0768db85f4257d8e3f273b3b94b025) (`cb46dcf36d0768db85f4257d8e3f273b3b94b025`) |
 | **Ref / PR** | [PR #1](https://github.com/othorizon/yapper/pull/1) (`dev`) |
-| **Workflow Run** | [#10 (`47311790996`)](https://github.com/othorizon/yapper/actions/runs/47311790996/attempts/1) |
+| **Workflow Run** | [#11 (`47327123325`)](https://github.com/othorizon/yapper/actions/runs/47327123325/attempts/1) |
 | **Event / Actor** | `pull_request` by `othorizon` |
-| **Captured At (UTC)** | `2026-12-04 10:11:29 UTC` |
+| **Captured At (UTC)** | `2026-12-04 11:50:57 UTC` |
 | **Total Screenshots** | 18 |
 
 ## Platform Overview
@@ -50,16 +50,16 @@ Automated visual snapshots captured by the E2E verification workflow in [`othori
 
 <table>
   <tr>
-    <td valign="top" width="50%"><a href="./windows/01-windows-login-gate.png"><img src="./windows/01-windows-login-gate.png" alt="Windows Yapper signed-out Team Cloud Login Gate" width="460" /></a><br /><strong>Windows Yapper signed-out Team Cloud Login Gate</strong><br /><sub><code>01-windows-login-gate.png</code> · 880×600 · 36 KB</sub></td>
-    <td valign="top" width="50%"><a href="./windows/02-windows-workspace.png"><img src="./windows/02-windows-workspace.png" alt="Windows Yapper signed-in Team Cloud workspace" width="460" /></a><br /><strong>Windows Yapper signed-in Team Cloud workspace</strong><br /><sub><code>02-windows-workspace.png</code> · 1008×681 · 62 KB</sub></td>
+    <td valign="top" width="50%"><a href="./windows/01-windows-login-gate.png"><img src="./windows/01-windows-login-gate.png" alt="Windows Yapper signed-out Team Cloud Login Gate" width="460" /></a><br /><strong>Windows Yapper signed-out Team Cloud Login Gate</strong><br /><sub><code>01-windows-login-gate.png</code> · 420×562 · 31 KB</sub></td>
+    <td valign="top" width="50%"><a href="./windows/02-windows-workspace.png"><img src="./windows/02-windows-workspace.png" alt="Windows Yapper signed-in Team Cloud workspace" width="460" /></a><br /><strong>Windows Yapper signed-in Team Cloud workspace</strong><br /><sub><code>02-windows-workspace.png</code> · 1008×681 · 61 KB</sub></td>
   </tr>
   <tr>
-    <td valign="top" width="50%"><a href="./windows/03-windows-new-project-modal.png"><img src="./windows/03-windows-new-project-modal.png" alt="Centered New Cloud Project modal sheet" width="460" /></a><br /><strong>Centered New Cloud Project modal sheet</strong><br /><sub><code>03-windows-new-project-modal.png</code> · 1008×681 · 60 KB</sub></td>
+    <td valign="top" width="50%"><a href="./windows/03-windows-new-project-modal.png"><img src="./windows/03-windows-new-project-modal.png" alt="Centered New Cloud Project modal sheet" width="460" /></a><br /><strong>Centered New Cloud Project modal sheet</strong><br /><sub><code>03-windows-new-project-modal.png</code> · 1008×681 · 61 KB</sub></td>
     <td valign="top" width="50%"><a href="./windows/04-windows-project-created.png"><img src="./windows/04-windows-project-created.png" alt="Cloud project created and listed in sidebar" width="460" /></a><br /><strong>Cloud project created and listed in sidebar</strong><br /><sub><code>04-windows-project-created.png</code> · 1008×681 · 48 KB</sub></td>
   </tr>
   <tr>
-    <td valign="top" width="50%"><a href="./windows/05-windows-item-detail.png"><img src="./windows/05-windows-item-detail.png" alt="Synced Team Cloud item opened in Review pane" width="460" /></a><br /><strong>Synced Team Cloud item opened in Review pane</strong><br /><sub><code>05-windows-item-detail.png</code> · 1008×681 · 51 KB</sub></td>
-    <td valign="top" width="50%"><a href="./windows/06-windows-settings-account-mcp.png"><img src="./windows/06-windows-settings-account-mcp.png" alt="Settings -&gt; Account showing quota and newly minted MCP token" width="460" /></a><br /><strong>Settings -&gt; Account showing quota and newly minted MCP token</strong><br /><sub><code>06-windows-settings-account-mcp.png</code> · 1008×681 · 61 KB</sub></td>
+    <td valign="top" width="50%"><a href="./windows/05-windows-item-detail.png"><img src="./windows/05-windows-item-detail.png" alt="Synced Team Cloud item opened in Review pane" width="460" /></a><br /><strong>Synced Team Cloud item opened in Review pane</strong><br /><sub><code>05-windows-item-detail.png</code> · 1008×681 · 52 KB</sub></td>
+    <td valign="top" width="50%"><a href="./windows/06-windows-settings-account-mcp.png"><img src="./windows/06-windows-settings-account-mcp.png" alt="Settings -&gt; Account showing quota and newly minted MCP token" width="460" /></a><br /><strong>Settings -&gt; Account showing quota and newly minted MCP token</strong><br /><sub><code>06-windows-settings-account-mcp.png</code> · 1008×681 · 60 KB</sub></td>
   </tr>
 </table>
 
