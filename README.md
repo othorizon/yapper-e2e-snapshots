@@ -6,11 +6,11 @@ Automated visual snapshots captured by the E2E verification workflow in [`othori
 
 | Field | Value |
 | :--- | :--- |
-| **Source Commit** | [`1ee5d5d`](https://github.com/othorizon/yapper/commit/1ee5d5d182d737da8476cbc656603688486f5c97) (`1ee5d5d182d737da8476cbc656603688486f5c97`) |
+| **Source Commit** | [`94e62e0`](https://github.com/othorizon/yapper/commit/94e62e08c6dba534243acf9925907ae1c6d84d0a) (`94e62e08c6dba534243acf9925907ae1c6d84d0a`) |
 | **Ref / PR** | [PR #1](https://github.com/othorizon/yapper/pull/1) (`dev`) |
-| **Workflow Run** | [#13 (`47341939427`)](https://github.com/othorizon/yapper/actions/runs/47341939427/attempts/1) |
+| **Workflow Run** | [#14 (`47344328393`)](https://github.com/othorizon/yapper/actions/runs/47344328393/attempts/1) |
 | **Event / Actor** | `pull_request` by `othorizon` |
-| **Captured At (UTC)** | `2026-12-04 13:26:31 UTC` |
+| **Captured At (UTC)** | `2026-12-04 13:41:16 UTC` |
 | **Total Screenshots** | 15 |
 
 ## Platform Overview
@@ -35,7 +35,7 @@ Automated visual snapshots captured by the E2E verification workflow in [`othori
     <td valign="top" width="50%"><a href="./admin/04-admin-share-acl.png"><img src="./admin/04-admin-share-acl.png" alt="Project ACL sharing modal with read-only teammate" width="460" /></a><br /><strong>Project ACL sharing modal with read-only teammate</strong><br /><sub><code>04-admin-share-acl.png</code> · 1440×900 · 82 KB</sub></td>
   </tr>
   <tr>
-    <td valign="top" width="50%"><a href="./admin/05-admin-mcp-token.png"><img src="./admin/05-admin-mcp-token.png" alt="Streamable HTTP MCP personal token generated" width="460" /></a><br /><strong>Streamable HTTP MCP personal token generated</strong><br /><sub><code>05-admin-mcp-token.png</code> · 1440×900 · 82 KB</sub></td>
+    <td valign="top" width="50%"><a href="./admin/05-admin-mcp-token.png"><img src="./admin/05-admin-mcp-token.png" alt="Streamable HTTP MCP personal token generated" width="460" /></a><br /><strong>Streamable HTTP MCP personal token generated</strong><br /><sub><code>05-admin-mcp-token.png</code> · 1440×900 · 81 KB</sub></td>
     <td valign="top" width="50%"><a href="./admin/06-admin-members.png"><img src="./admin/06-admin-members.png" alt="Admin view — Team members and quota controls" width="460" /></a><br /><strong>Admin view — Team members and quota controls</strong><br /><sub><code>06-admin-members.png</code> · 1440×900 · 61 KB</sub></td>
   </tr>
   <tr>
@@ -58,7 +58,7 @@ Automated visual snapshots captured by the E2E verification workflow in [`othori
     <td valign="top" width="50%"><a href="./windows/04-windows-project-created.png"><img src="./windows/04-windows-project-created.png" alt="Cloud project created and listed in sidebar" width="460" /></a><br /><strong>Cloud project created and listed in sidebar</strong><br /><sub><code>04-windows-project-created.png</code> · 1008×681 · 48 KB</sub></td>
   </tr>
   <tr>
-    <td valign="top" width="50%"><a href="./windows/05-windows-item-detail.png"><img src="./windows/05-windows-item-detail.png" alt="Synced Team Cloud item opened in Review pane with per-frame screenshot note and voice player" width="460" /></a><br /><strong>Synced Team Cloud item opened in Review pane with per-frame screenshot note and voice player</strong><br /><sub><code>05-windows-item-detail.png</code> · 1008×681 · 51 KB</sub></td>
+    <td valign="top" width="50%"><a href="./windows/05-windows-item-detail.png"><img src="./windows/05-windows-item-detail.png" alt="Synced Team Cloud item opened in Review pane with per-frame screenshot note and voice player" width="460" /></a><br /><strong>Synced Team Cloud item opened in Review pane with per-frame screenshot note and voice player</strong><br /><sub><code>05-windows-item-detail.png</code> · 1008×681 · 54 KB</sub></td>
     <td valign="top" width="50%"><a href="./windows/06-windows-settings-account-mcp.png"><img src="./windows/06-windows-settings-account-mcp.png" alt="Settings -&gt; Account showing quota and newly minted MCP token" width="460" /></a><br /><strong>Settings -&gt; Account showing quota and newly minted MCP token</strong><br /><sub><code>06-windows-settings-account-mcp.png</code> · 1008×681 · 60 KB</sub></td>
   </tr>
 </table>
