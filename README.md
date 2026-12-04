@@ -6,11 +6,11 @@ Automated visual snapshots captured by the E2E verification workflow in [`othori
 
 | Field | Value |
 | :--- | :--- |
-| **Source Commit** | [`d61f3eb`](https://github.com/othorizon/yapper/commit/d61f3ebaec22d259bb5e97fcd5782267b52c875a) (`d61f3ebaec22d259bb5e97fcd5782267b52c875a`) |
-| **Ref / PR** | [PR #1](https://github.com/othorizon/yapper/pull/1) (`dev`) |
-| **Workflow Run** | [#16 (`47349188768`)](https://github.com/othorizon/yapper/actions/runs/47349188768/attempts/1) |
-| **Event / Actor** | `pull_request` by `othorizon` |
-| **Captured At (UTC)** | `2026-12-04 14:11:26 UTC` |
+| **Source Commit** | [`8b2fde8`](https://github.com/othorizon/yapper/commit/8b2fde82a78693b1d37c16fb918c36927320037f) (`8b2fde82a78693b1d37c16fb918c36927320037f`) |
+| **Ref / PR** | `main` |
+| **Workflow Run** | [#17 (`47355449151`)](https://github.com/othorizon/yapper/actions/runs/47355449151/attempts/1) |
+| **Event / Actor** | `push` by `othorizon` |
+| **Captured At (UTC)** | `2026-12-04 14:45:58 UTC` |
 | **Total Screenshots** | 19 |
 
 ## Platform Overview
@@ -35,12 +35,12 @@ Automated visual snapshots captured by the E2E verification workflow in [`othori
     <td valign="top" width="50%"><a href="./admin/04-admin-share-acl.png"><img src="./admin/04-admin-share-acl.png" alt="Project ACL sharing modal with read-only teammate" width="460" /></a><br /><strong>Project ACL sharing modal with read-only teammate</strong><br /><sub><code>04-admin-share-acl.png</code> · 1440×900 · 82 KB</sub></td>
   </tr>
   <tr>
-    <td valign="top" width="50%"><a href="./admin/05-admin-mcp-token.png"><img src="./admin/05-admin-mcp-token.png" alt="Streamable HTTP MCP personal token generated" width="460" /></a><br /><strong>Streamable HTTP MCP personal token generated</strong><br /><sub><code>05-admin-mcp-token.png</code> · 1440×900 · 82 KB</sub></td>
+    <td valign="top" width="50%"><a href="./admin/05-admin-mcp-token.png"><img src="./admin/05-admin-mcp-token.png" alt="Streamable HTTP MCP personal token generated" width="460" /></a><br /><strong>Streamable HTTP MCP personal token generated</strong><br /><sub><code>05-admin-mcp-token.png</code> · 1440×900 · 83 KB</sub></td>
     <td valign="top" width="50%"><a href="./admin/06-admin-members.png"><img src="./admin/06-admin-members.png" alt="Admin view — Team members and quota controls" width="460" /></a><br /><strong>Admin view — Team members and quota controls</strong><br /><sub><code>06-admin-members.png</code> · 1440×900 · 61 KB</sub></td>
   </tr>
   <tr>
     <td valign="top" width="50%"><a href="./admin/07-admin-models.png"><img src="./admin/07-admin-models.png" alt="Admin view — Bailian model catalog and proxy settings" width="460" /></a><br /><strong>Admin view — Bailian model catalog and proxy settings</strong><br /><sub><code>07-admin-models.png</code> · 1440×900 · 64 KB</sub></td>
-    <td valign="top" width="50%"><a href="./admin/08-admin-usage-assets.png"><img src="./admin/08-admin-usage-assets.png" alt="Admin view — Usage ledger and archived voice assets" width="460" /></a><br /><strong>Admin view — Usage ledger and archived voice assets</strong><br /><sub><code>08-admin-usage-assets.png</code> · 1440×900 · 74 KB</sub></td>
+    <td valign="top" width="50%"><a href="./admin/08-admin-usage-assets.png"><img src="./admin/08-admin-usage-assets.png" alt="Admin view — Usage ledger and archived voice assets" width="460" /></a><br /><strong>Admin view — Usage ledger and archived voice assets</strong><br /><sub><code>08-admin-usage-assets.png</code> · 1440×900 · 75 KB</sub></td>
   </tr>
 </table>
 
@@ -58,7 +58,7 @@ Automated visual snapshots captured by the E2E verification workflow in [`othori
     <td valign="top" width="50%"><a href="./windows/04-windows-project-created.png"><img src="./windows/04-windows-project-created.png" alt="Cloud project created and listed in sidebar" width="460" /></a><br /><strong>Cloud project created and listed in sidebar</strong><br /><sub><code>04-windows-project-created.png</code> · 1008×681 · 48 KB</sub></td>
   </tr>
   <tr>
-    <td valign="top" width="50%"><a href="./windows/05-windows-item-detail.png"><img src="./windows/05-windows-item-detail.png" alt="Synced Team Cloud item opened in Review pane with per-frame screenshot note and voice player" width="460" /></a><br /><strong>Synced Team Cloud item opened in Review pane with per-frame screenshot note and voice player</strong><br /><sub><code>05-windows-item-detail.png</code> · 1008×681 · 51 KB</sub></td>
+    <td valign="top" width="50%"><a href="./windows/05-windows-item-detail.png"><img src="./windows/05-windows-item-detail.png" alt="Synced Team Cloud item opened in Review pane with per-frame screenshot note and voice player" width="460" /></a><br /><strong>Synced Team Cloud item opened in Review pane with per-frame screenshot note and voice player</strong><br /><sub><code>05-windows-item-detail.png</code> · 1008×681 · 54 KB</sub></td>
     <td valign="top" width="50%"><a href="./windows/06-windows-settings-account-mcp.png"><img src="./windows/06-windows-settings-account-mcp.png" alt="Settings -&gt; Account showing quota and newly minted MCP token" width="460" /></a><br /><strong>Settings -&gt; Account showing quota and newly minted MCP token</strong><br /><sub><code>06-windows-settings-account-mcp.png</code> · 1008×681 · 60 KB</sub></td>
   </tr>
 </table>
