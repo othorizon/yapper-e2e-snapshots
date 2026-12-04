@@ -6,12 +6,12 @@ Automated visual snapshots captured by the E2E verification workflow in [`othori
 
 | Field | Value |
 | :--- | :--- |
-| **Source Commit** | [`e340c9a`](https://github.com/othorizon/yapper/commit/e340c9a04c6ad92adc7b4e962f5afe96510e4b06) (`e340c9a04c6ad92adc7b4e962f5afe96510e4b06`) |
+| **Source Commit** | [`d61f3eb`](https://github.com/othorizon/yapper/commit/d61f3ebaec22d259bb5e97fcd5782267b52c875a) (`d61f3ebaec22d259bb5e97fcd5782267b52c875a`) |
 | **Ref / PR** | [PR #1](https://github.com/othorizon/yapper/pull/1) (`dev`) |
-| **Workflow Run** | [#15 (`47346622691`)](https://github.com/othorizon/yapper/actions/runs/47346622691/attempts/1) |
+| **Workflow Run** | [#16 (`47349188768`)](https://github.com/othorizon/yapper/actions/runs/47349188768/attempts/1) |
 | **Event / Actor** | `pull_request` by `othorizon` |
-| **Captured At (UTC)** | `2026-12-04 13:56:09 UTC` |
-| **Total Screenshots** | 15 |
+| **Captured At (UTC)** | `2026-12-04 14:11:26 UTC` |
+| **Total Screenshots** | 19 |
 
 ## Platform Overview
 
@@ -19,7 +19,7 @@ Automated visual snapshots captured by the E2E verification workflow in [`othori
 | :--- | :--- | :--- | ---: |
 | [Admin & Cloud API (Ubuntu)](#admin--cloud-api-ubuntu) | ✅ Passed | `present` | 8 |
 | [Desktop (Windows)](#desktop-windows) | ✅ Passed | `present` | 6 |
-| [Desktop (macOS)](#desktop-macos) | ❌ Failed | `missing` | 1 |
+| [Desktop (macOS)](#desktop-macos) | ✅ Passed | `present` | 5 |
 
 ## Admin & Cloud API (Ubuntu)
 
@@ -35,7 +35,7 @@ Automated visual snapshots captured by the E2E verification workflow in [`othori
     <td valign="top" width="50%"><a href="./admin/04-admin-share-acl.png"><img src="./admin/04-admin-share-acl.png" alt="Project ACL sharing modal with read-only teammate" width="460" /></a><br /><strong>Project ACL sharing modal with read-only teammate</strong><br /><sub><code>04-admin-share-acl.png</code> · 1440×900 · 82 KB</sub></td>
   </tr>
   <tr>
-    <td valign="top" width="50%"><a href="./admin/05-admin-mcp-token.png"><img src="./admin/05-admin-mcp-token.png" alt="Streamable HTTP MCP personal token generated" width="460" /></a><br /><strong>Streamable HTTP MCP personal token generated</strong><br /><sub><code>05-admin-mcp-token.png</code> · 1440×900 · 81 KB</sub></td>
+    <td valign="top" width="50%"><a href="./admin/05-admin-mcp-token.png"><img src="./admin/05-admin-mcp-token.png" alt="Streamable HTTP MCP personal token generated" width="460" /></a><br /><strong>Streamable HTTP MCP personal token generated</strong><br /><sub><code>05-admin-mcp-token.png</code> · 1440×900 · 82 KB</sub></td>
     <td valign="top" width="50%"><a href="./admin/06-admin-members.png"><img src="./admin/06-admin-members.png" alt="Admin view — Team members and quota controls" width="460" /></a><br /><strong>Admin view — Team members and quota controls</strong><br /><sub><code>06-admin-members.png</code> · 1440×900 · 61 KB</sub></td>
   </tr>
   <tr>
@@ -65,11 +65,19 @@ Automated visual snapshots captured by the E2E verification workflow in [`othori
 
 ## Desktop (macOS)
 
-**Status:** ❌ Failed · **Screenshots:** 1 · *(partial capture: `manifest.json` was not written before the job ended)*
+**Status:** ✅ Passed · **Screenshots:** 5
 
 <table>
   <tr>
-    <td valign="top" width="50%"><a href="./macos/01-macos-login-gate.png"><img src="./macos/01-macos-login-gate.png" alt="01 macos login gate" width="460" /></a><br /><strong>01 macos login gate</strong><br /><sub><code>01-macos-login-gate.png</code> · 392×261 · 27 KB · unlisted</sub></td>
+    <td valign="top" width="50%"><a href="./macos/01-macos-login-gate.png"><img src="./macos/01-macos-login-gate.png" alt="macOS Yapper.app signed-out Team Cloud Login Gate" width="460" /></a><br /><strong>macOS Yapper.app signed-out Team Cloud Login Gate</strong><br /><sub><code>01-macos-login-gate.png</code> · 392×261 · 27 KB</sub></td>
+    <td valign="top" width="50%"><a href="./macos/02-macos-main-workspace.png"><img src="./macos/02-macos-main-workspace.png" alt="macOS Yapper.app signed-in Team Cloud workspace" width="460" /></a><br /><strong>macOS Yapper.app signed-in Team Cloud workspace</strong><br /><sub><code>02-macos-main-workspace.png</code> · 1320×684 · 99 KB</sub></td>
+  </tr>
+  <tr>
+    <td valign="top" width="50%"><a href="./macos/02b-macos-item-detail.png"><img src="./macos/02b-macos-item-detail.png" alt="macOS Yapper.app synced item detail showing per-frame screenshot note and voice player" width="460" /></a><br /><strong>macOS Yapper.app synced item detail showing per-frame screenshot note and voice player</strong><br /><sub><code>02b-macos-item-detail.png</code> · 1320×684 · 58 KB</sub></td>
+    <td valign="top" width="50%"><a href="./macos/03-macos-settings-account.png"><img src="./macos/03-macos-settings-account.png" alt="macOS Yapper.app Settings -&gt; Account pane" width="460" /></a><br /><strong>macOS Yapper.app Settings -&gt; Account pane</strong><br /><sub><code>03-macos-settings-account.png</code> · 860×620 · 72 KB</sub></td>
+  </tr>
+  <tr>
+    <td valign="top" width="50%"><a href="./macos/04-macos-after-snap.png"><img src="./macos/04-macos-after-snap.png" alt="macOS Yapper.app main window after fixture Snap capture" width="460" /></a><br /><strong>macOS Yapper.app main window after fixture Snap capture</strong><br /><sub><code>04-macos-after-snap.png</code> · 1320×684 · 59 KB</sub></td>
     <td width="50%"></td>
   </tr>
 </table>
