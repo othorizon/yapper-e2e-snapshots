@@ -6,11 +6,11 @@ Automated visual snapshots captured by the E2E verification workflow in [`othori
 
 | Field | Value |
 | :--- | :--- |
-| **Source Commit** | [`833b45d`](https://github.com/othorizon/yapper/commit/833b45d0141306e8b8dc38d6bb3d9313fb1c097a) (`833b45d0141306e8b8dc38d6bb3d9313fb1c097a`) |
+| **Source Commit** | [`b01d729`](https://github.com/othorizon/yapper/commit/b01d729bd15b109f49f7b0fb9b5ed13b9cfd4563) (`b01d729bd15b109f49f7b0fb9b5ed13b9cfd4563`) |
 | **Ref / PR** | `main` |
-| **Workflow Run** | [#7 (`47277550636`)](https://github.com/othorizon/yapper/actions/runs/47277550636/attempts/1) |
+| **Workflow Run** | [#8 (`47283238623`)](https://github.com/othorizon/yapper/actions/runs/47283238623/attempts/1) |
 | **Event / Actor** | `push` by `othorizon` |
-| **Captured At (UTC)** | `2026-12-04 06:03:42 UTC` |
+| **Captured At (UTC)** | `2026-12-04 06:52:19 UTC` |
 | **Total Screenshots** | 18 |
 
 ## Platform Overview
@@ -35,7 +35,7 @@ Automated visual snapshots captured by the E2E verification workflow in [`othori
     <td valign="top" width="50%"><a href="./admin/04-admin-share-acl.png"><img src="./admin/04-admin-share-acl.png" alt="Project ACL sharing modal with read-only teammate" width="460" /></a><br /><strong>Project ACL sharing modal with read-only teammate</strong><br /><sub><code>04-admin-share-acl.png</code> · 1440×900 · 80 KB</sub></td>
   </tr>
   <tr>
-    <td valign="top" width="50%"><a href="./admin/05-admin-mcp-token.png"><img src="./admin/05-admin-mcp-token.png" alt="Streamable HTTP MCP personal token generated" width="460" /></a><br /><strong>Streamable HTTP MCP personal token generated</strong><br /><sub><code>05-admin-mcp-token.png</code> · 1440×900 · 79 KB</sub></td>
+    <td valign="top" width="50%"><a href="./admin/05-admin-mcp-token.png"><img src="./admin/05-admin-mcp-token.png" alt="Streamable HTTP MCP personal token generated" width="460" /></a><br /><strong>Streamable HTTP MCP personal token generated</strong><br /><sub><code>05-admin-mcp-token.png</code> · 1440×900 · 80 KB</sub></td>
     <td valign="top" width="50%"><a href="./admin/06-admin-members.png"><img src="./admin/06-admin-members.png" alt="Admin view — Team members and quota controls" width="460" /></a><br /><strong>Admin view — Team members and quota controls</strong><br /><sub><code>06-admin-members.png</code> · 1440×900 · 59 KB</sub></td>
   </tr>
   <tr>
@@ -59,7 +59,7 @@ Automated visual snapshots captured by the E2E verification workflow in [`othori
   </tr>
   <tr>
     <td valign="top" width="50%"><a href="./windows/05-windows-item-detail.png"><img src="./windows/05-windows-item-detail.png" alt="Synced Team Cloud item opened in Review pane" width="460" /></a><br /><strong>Synced Team Cloud item opened in Review pane</strong><br /><sub><code>05-windows-item-detail.png</code> · 1008×681 · 51 KB</sub></td>
-    <td valign="top" width="50%"><a href="./windows/06-windows-settings-account-mcp.png"><img src="./windows/06-windows-settings-account-mcp.png" alt="Settings -&gt; Account showing quota and newly minted MCP token" width="460" /></a><br /><strong>Settings -&gt; Account showing quota and newly minted MCP token</strong><br /><sub><code>06-windows-settings-account-mcp.png</code> · 1008×681 · 60 KB</sub></td>
+    <td valign="top" width="50%"><a href="./windows/06-windows-settings-account-mcp.png"><img src="./windows/06-windows-settings-account-mcp.png" alt="Settings -&gt; Account showing quota and newly minted MCP token" width="460" /></a><br /><strong>Settings -&gt; Account showing quota and newly minted MCP token</strong><br /><sub><code>06-windows-settings-account-mcp.png</code> · 1008×681 · 61 KB</sub></td>
   </tr>
 </table>
 
