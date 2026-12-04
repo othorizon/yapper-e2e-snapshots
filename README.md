@@ -6,12 +6,12 @@ Automated visual snapshots captured by the E2E verification workflow in [`othori
 
 | Field | Value |
 | :--- | :--- |
-| **Source Commit** | [`e2bb7b0`](https://github.com/othorizon/yapper/commit/e2bb7b03dc3f2f750532d7596a7259cdd0c653e0) (`e2bb7b03dc3f2f750532d7596a7259cdd0c653e0`) |
+| **Source Commit** | [`1ee5d5d`](https://github.com/othorizon/yapper/commit/1ee5d5d182d737da8476cbc656603688486f5c97) (`1ee5d5d182d737da8476cbc656603688486f5c97`) |
 | **Ref / PR** | [PR #1](https://github.com/othorizon/yapper/pull/1) (`dev`) |
-| **Workflow Run** | [#12 (`47328973208`)](https://github.com/othorizon/yapper/actions/runs/47328973208/attempts/1) |
+| **Workflow Run** | [#13 (`47341939427`)](https://github.com/othorizon/yapper/actions/runs/47341939427/attempts/1) |
 | **Event / Actor** | `pull_request` by `othorizon` |
-| **Captured At (UTC)** | `2026-12-04 12:02:06 UTC` |
-| **Total Screenshots** | 18 |
+| **Captured At (UTC)** | `2026-12-04 13:26:31 UTC` |
+| **Total Screenshots** | 15 |
 
 ## Platform Overview
 
@@ -19,7 +19,7 @@ Automated visual snapshots captured by the E2E verification workflow in [`othori
 | :--- | :--- | :--- | ---: |
 | [Admin & Cloud API (Ubuntu)](#admin--cloud-api-ubuntu) | ✅ Passed | `present` | 8 |
 | [Desktop (Windows)](#desktop-windows) | ✅ Passed | `present` | 6 |
-| [Desktop (macOS)](#desktop-macos) | ✅ Passed | `present` | 4 |
+| [Desktop (macOS)](#desktop-macos) | ❌ Failed | `missing` | 1 |
 
 ## Admin & Cloud API (Ubuntu)
 
@@ -35,12 +35,12 @@ Automated visual snapshots captured by the E2E verification workflow in [`othori
     <td valign="top" width="50%"><a href="./admin/04-admin-share-acl.png"><img src="./admin/04-admin-share-acl.png" alt="Project ACL sharing modal with read-only teammate" width="460" /></a><br /><strong>Project ACL sharing modal with read-only teammate</strong><br /><sub><code>04-admin-share-acl.png</code> · 1440×900 · 82 KB</sub></td>
   </tr>
   <tr>
-    <td valign="top" width="50%"><a href="./admin/05-admin-mcp-token.png"><img src="./admin/05-admin-mcp-token.png" alt="Streamable HTTP MCP personal token generated" width="460" /></a><br /><strong>Streamable HTTP MCP personal token generated</strong><br /><sub><code>05-admin-mcp-token.png</code> · 1440×900 · 83 KB</sub></td>
+    <td valign="top" width="50%"><a href="./admin/05-admin-mcp-token.png"><img src="./admin/05-admin-mcp-token.png" alt="Streamable HTTP MCP personal token generated" width="460" /></a><br /><strong>Streamable HTTP MCP personal token generated</strong><br /><sub><code>05-admin-mcp-token.png</code> · 1440×900 · 82 KB</sub></td>
     <td valign="top" width="50%"><a href="./admin/06-admin-members.png"><img src="./admin/06-admin-members.png" alt="Admin view — Team members and quota controls" width="460" /></a><br /><strong>Admin view — Team members and quota controls</strong><br /><sub><code>06-admin-members.png</code> · 1440×900 · 61 KB</sub></td>
   </tr>
   <tr>
     <td valign="top" width="50%"><a href="./admin/07-admin-models.png"><img src="./admin/07-admin-models.png" alt="Admin view — Bailian model catalog and proxy settings" width="460" /></a><br /><strong>Admin view — Bailian model catalog and proxy settings</strong><br /><sub><code>07-admin-models.png</code> · 1440×900 · 64 KB</sub></td>
-    <td valign="top" width="50%"><a href="./admin/08-admin-usage-assets.png"><img src="./admin/08-admin-usage-assets.png" alt="Admin view — Usage ledger and archived voice assets" width="460" /></a><br /><strong>Admin view — Usage ledger and archived voice assets</strong><br /><sub><code>08-admin-usage-assets.png</code> · 1440×900 · 75 KB</sub></td>
+    <td valign="top" width="50%"><a href="./admin/08-admin-usage-assets.png"><img src="./admin/08-admin-usage-assets.png" alt="Admin view — Usage ledger and archived voice assets" width="460" /></a><br /><strong>Admin view — Usage ledger and archived voice assets</strong><br /><sub><code>08-admin-usage-assets.png</code> · 1440×900 · 74 KB</sub></td>
   </tr>
 </table>
 
@@ -58,22 +58,18 @@ Automated visual snapshots captured by the E2E verification workflow in [`othori
     <td valign="top" width="50%"><a href="./windows/04-windows-project-created.png"><img src="./windows/04-windows-project-created.png" alt="Cloud project created and listed in sidebar" width="460" /></a><br /><strong>Cloud project created and listed in sidebar</strong><br /><sub><code>04-windows-project-created.png</code> · 1008×681 · 48 KB</sub></td>
   </tr>
   <tr>
-    <td valign="top" width="50%"><a href="./windows/05-windows-item-detail.png"><img src="./windows/05-windows-item-detail.png" alt="Synced Team Cloud item opened in Review pane" width="460" /></a><br /><strong>Synced Team Cloud item opened in Review pane</strong><br /><sub><code>05-windows-item-detail.png</code> · 1008×681 · 51 KB</sub></td>
+    <td valign="top" width="50%"><a href="./windows/05-windows-item-detail.png"><img src="./windows/05-windows-item-detail.png" alt="Synced Team Cloud item opened in Review pane with per-frame screenshot note and voice player" width="460" /></a><br /><strong>Synced Team Cloud item opened in Review pane with per-frame screenshot note and voice player</strong><br /><sub><code>05-windows-item-detail.png</code> · 1008×681 · 51 KB</sub></td>
     <td valign="top" width="50%"><a href="./windows/06-windows-settings-account-mcp.png"><img src="./windows/06-windows-settings-account-mcp.png" alt="Settings -&gt; Account showing quota and newly minted MCP token" width="460" /></a><br /><strong>Settings -&gt; Account showing quota and newly minted MCP token</strong><br /><sub><code>06-windows-settings-account-mcp.png</code> · 1008×681 · 60 KB</sub></td>
   </tr>
 </table>
 
 ## Desktop (macOS)
 
-**Status:** ✅ Passed · **Screenshots:** 4
+**Status:** ❌ Failed · **Screenshots:** 1 · *(partial capture: `manifest.json` was not written before the job ended)*
 
 <table>
   <tr>
-    <td valign="top" width="50%"><a href="./macos/01-macos-login-gate.png"><img src="./macos/01-macos-login-gate.png" alt="macOS Yapper.app signed-out Team Cloud Login Gate" width="460" /></a><br /><strong>macOS Yapper.app signed-out Team Cloud Login Gate</strong><br /><sub><code>01-macos-login-gate.png</code> · 392×261 · 27 KB</sub></td>
-    <td valign="top" width="50%"><a href="./macos/02-macos-main-workspace.png"><img src="./macos/02-macos-main-workspace.png" alt="macOS Yapper.app signed-in Team Cloud workspace" width="460" /></a><br /><strong>macOS Yapper.app signed-in Team Cloud workspace</strong><br /><sub><code>02-macos-main-workspace.png</code> · 1320×684 · 113 KB</sub></td>
-  </tr>
-  <tr>
-    <td valign="top" width="50%"><a href="./macos/03-macos-settings-account.png"><img src="./macos/03-macos-settings-account.png" alt="macOS Yapper.app Settings -&gt; Account pane" width="460" /></a><br /><strong>macOS Yapper.app Settings -&gt; Account pane</strong><br /><sub><code>03-macos-settings-account.png</code> · 860×620 · 72 KB</sub></td>
-    <td valign="top" width="50%"><a href="./macos/04-macos-after-snap.png"><img src="./macos/04-macos-after-snap.png" alt="macOS Yapper.app main window after fixture Snap capture" width="460" /></a><br /><strong>macOS Yapper.app main window after fixture Snap capture</strong><br /><sub><code>04-macos-after-snap.png</code> · 1320×684 · 113 KB</sub></td>
+    <td valign="top" width="50%"><a href="./macos/01-macos-login-gate.png"><img src="./macos/01-macos-login-gate.png" alt="01 macos login gate" width="460" /></a><br /><strong>01 macos login gate</strong><br /><sub><code>01-macos-login-gate.png</code> · 392×261 · 27 KB · unlisted</sub></td>
+    <td width="50%"></td>
   </tr>
 </table>
