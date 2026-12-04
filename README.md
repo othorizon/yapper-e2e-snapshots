@@ -6,11 +6,11 @@ Automated visual snapshots captured by the E2E verification workflow in [`othori
 
 | Field | Value |
 | :--- | :--- |
-| **Source Commit** | [`b01d729`](https://github.com/othorizon/yapper/commit/b01d729bd15b109f49f7b0fb9b5ed13b9cfd4563) (`b01d729bd15b109f49f7b0fb9b5ed13b9cfd4563`) |
-| **Ref / PR** | `main` |
-| **Workflow Run** | [#8 (`47283238623`)](https://github.com/othorizon/yapper/actions/runs/47283238623/attempts/1) |
-| **Event / Actor** | `push` by `othorizon` |
-| **Captured At (UTC)** | `2026-12-04 06:52:19 UTC` |
+| **Source Commit** | [`47f2417`](https://github.com/othorizon/yapper/commit/47f241764962e28b01bc579443f5145e4dc74467) (`47f241764962e28b01bc579443f5145e4dc74467`) |
+| **Ref / PR** | [PR #1](https://github.com/othorizon/yapper/pull/1) (`dev`) |
+| **Workflow Run** | [#9 (`47305661964`)](https://github.com/othorizon/yapper/actions/runs/47305661964/attempts/1) |
+| **Event / Actor** | `pull_request` by `othorizon` |
+| **Captured At (UTC)** | `2026-12-04 09:33:48 UTC` |
 | **Total Screenshots** | 18 |
 
 ## Platform Overview
@@ -27,20 +27,20 @@ Automated visual snapshots captured by the E2E verification workflow in [`othori
 
 <table>
   <tr>
-    <td valign="top" width="50%"><a href="./admin/01-admin-login.png"><img src="./admin/01-admin-login.png" alt="Admin Portal login screen with OIDC SSO &amp; Dev Login" width="460" /></a><br /><strong>Admin Portal login screen with OIDC SSO &amp; Dev Login</strong><br /><sub><code>01-admin-login.png</code> · 1440×900 · 31 KB</sub></td>
-    <td valign="top" width="50%"><a href="./admin/02-admin-overview-oidc.png"><img src="./admin/02-admin-overview-oidc.png" alt="Signed in via Mock OIDC — Overview &amp; Quota dashboard" width="460" /></a><br /><strong>Signed in via Mock OIDC — Overview &amp; Quota dashboard</strong><br /><sub><code>02-admin-overview-oidc.png</code> · 1440×900 · 67 KB</sub></td>
+    <td valign="top" width="50%"><a href="./admin/01-admin-login.png"><img src="./admin/01-admin-login.png" alt="Admin Portal login screen with OIDC SSO &amp; Dev Login" width="460" /></a><br /><strong>Admin Portal login screen with OIDC SSO &amp; Dev Login</strong><br /><sub><code>01-admin-login.png</code> · 1440×900 · 39 KB</sub></td>
+    <td valign="top" width="50%"><a href="./admin/02-admin-overview-oidc.png"><img src="./admin/02-admin-overview-oidc.png" alt="Signed in via Mock OIDC — Overview &amp; Quota dashboard" width="460" /></a><br /><strong>Signed in via Mock OIDC — Overview &amp; Quota dashboard</strong><br /><sub><code>02-admin-overview-oidc.png</code> · 1440×900 · 69 KB</sub></td>
   </tr>
   <tr>
-    <td valign="top" width="50%"><a href="./admin/03-admin-projects-items.png"><img src="./admin/03-admin-projects-items.png" alt="Created Team Cloud project and item" width="460" /></a><br /><strong>Created Team Cloud project and item</strong><br /><sub><code>03-admin-projects-items.png</code> · 1440×900 · 71 KB</sub></td>
-    <td valign="top" width="50%"><a href="./admin/04-admin-share-acl.png"><img src="./admin/04-admin-share-acl.png" alt="Project ACL sharing modal with read-only teammate" width="460" /></a><br /><strong>Project ACL sharing modal with read-only teammate</strong><br /><sub><code>04-admin-share-acl.png</code> · 1440×900 · 80 KB</sub></td>
+    <td valign="top" width="50%"><a href="./admin/03-admin-projects-items.png"><img src="./admin/03-admin-projects-items.png" alt="Created Team Cloud project and item" width="460" /></a><br /><strong>Created Team Cloud project and item</strong><br /><sub><code>03-admin-projects-items.png</code> · 1440×900 · 73 KB</sub></td>
+    <td valign="top" width="50%"><a href="./admin/04-admin-share-acl.png"><img src="./admin/04-admin-share-acl.png" alt="Project ACL sharing modal with read-only teammate" width="460" /></a><br /><strong>Project ACL sharing modal with read-only teammate</strong><br /><sub><code>04-admin-share-acl.png</code> · 1440×900 · 82 KB</sub></td>
   </tr>
   <tr>
-    <td valign="top" width="50%"><a href="./admin/05-admin-mcp-token.png"><img src="./admin/05-admin-mcp-token.png" alt="Streamable HTTP MCP personal token generated" width="460" /></a><br /><strong>Streamable HTTP MCP personal token generated</strong><br /><sub><code>05-admin-mcp-token.png</code> · 1440×900 · 80 KB</sub></td>
-    <td valign="top" width="50%"><a href="./admin/06-admin-members.png"><img src="./admin/06-admin-members.png" alt="Admin view — Team members and quota controls" width="460" /></a><br /><strong>Admin view — Team members and quota controls</strong><br /><sub><code>06-admin-members.png</code> · 1440×900 · 59 KB</sub></td>
+    <td valign="top" width="50%"><a href="./admin/05-admin-mcp-token.png"><img src="./admin/05-admin-mcp-token.png" alt="Streamable HTTP MCP personal token generated" width="460" /></a><br /><strong>Streamable HTTP MCP personal token generated</strong><br /><sub><code>05-admin-mcp-token.png</code> · 1440×900 · 83 KB</sub></td>
+    <td valign="top" width="50%"><a href="./admin/06-admin-members.png"><img src="./admin/06-admin-members.png" alt="Admin view — Team members and quota controls" width="460" /></a><br /><strong>Admin view — Team members and quota controls</strong><br /><sub><code>06-admin-members.png</code> · 1440×900 · 61 KB</sub></td>
   </tr>
   <tr>
-    <td valign="top" width="50%"><a href="./admin/07-admin-models.png"><img src="./admin/07-admin-models.png" alt="Admin view — Bailian model catalog and proxy settings" width="460" /></a><br /><strong>Admin view — Bailian model catalog and proxy settings</strong><br /><sub><code>07-admin-models.png</code> · 1440×900 · 62 KB</sub></td>
-    <td valign="top" width="50%"><a href="./admin/08-admin-usage-assets.png"><img src="./admin/08-admin-usage-assets.png" alt="Admin view — Usage ledger and archived voice assets" width="460" /></a><br /><strong>Admin view — Usage ledger and archived voice assets</strong><br /><sub><code>08-admin-usage-assets.png</code> · 1440×900 · 73 KB</sub></td>
+    <td valign="top" width="50%"><a href="./admin/07-admin-models.png"><img src="./admin/07-admin-models.png" alt="Admin view — Bailian model catalog and proxy settings" width="460" /></a><br /><strong>Admin view — Bailian model catalog and proxy settings</strong><br /><sub><code>07-admin-models.png</code> · 1440×900 · 64 KB</sub></td>
+    <td valign="top" width="50%"><a href="./admin/08-admin-usage-assets.png"><img src="./admin/08-admin-usage-assets.png" alt="Admin view — Usage ledger and archived voice assets" width="460" /></a><br /><strong>Admin view — Usage ledger and archived voice assets</strong><br /><sub><code>08-admin-usage-assets.png</code> · 1440×900 · 75 KB</sub></td>
   </tr>
 </table>
 
@@ -59,7 +59,7 @@ Automated visual snapshots captured by the E2E verification workflow in [`othori
   </tr>
   <tr>
     <td valign="top" width="50%"><a href="./windows/05-windows-item-detail.png"><img src="./windows/05-windows-item-detail.png" alt="Synced Team Cloud item opened in Review pane" width="460" /></a><br /><strong>Synced Team Cloud item opened in Review pane</strong><br /><sub><code>05-windows-item-detail.png</code> · 1008×681 · 51 KB</sub></td>
-    <td valign="top" width="50%"><a href="./windows/06-windows-settings-account-mcp.png"><img src="./windows/06-windows-settings-account-mcp.png" alt="Settings -&gt; Account showing quota and newly minted MCP token" width="460" /></a><br /><strong>Settings -&gt; Account showing quota and newly minted MCP token</strong><br /><sub><code>06-windows-settings-account-mcp.png</code> · 1008×681 · 61 KB</sub></td>
+    <td valign="top" width="50%"><a href="./windows/06-windows-settings-account-mcp.png"><img src="./windows/06-windows-settings-account-mcp.png" alt="Settings -&gt; Account showing quota and newly minted MCP token" width="460" /></a><br /><strong>Settings -&gt; Account showing quota and newly minted MCP token</strong><br /><sub><code>06-windows-settings-account-mcp.png</code> · 1008×681 · 60 KB</sub></td>
   </tr>
 </table>
 

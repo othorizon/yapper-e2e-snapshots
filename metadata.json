@@ -1,15 +1,15 @@
 {
   "source_repo": "othorizon/yapper",
-  "source_sha": "b01d729bd15b109f49f7b0fb9b5ed13b9cfd4563",
-  "ref_name": "main",
-  "event_name": "push",
-  "pr_number": null,
+  "source_sha": "47f241764962e28b01bc579443f5145e4dc74467",
+  "ref_name": "dev",
+  "event_name": "pull_request",
+  "pr_number": "1",
   "actor": "othorizon",
-  "run_id": "47283238623",
-  "run_number": "8",
+  "run_id": "47305661964",
+  "run_number": "9",
   "run_attempt": "1",
-  "run_url": "https://github.com/othorizon/yapper/actions/runs/47283238623/attempts/1",
-  "generated_at": "2026-12-04 06:52:19 UTC",
+  "run_url": "https://github.com/othorizon/yapper/actions/runs/47305661964/attempts/1",
+  "generated_at": "2026-12-04 09:33:48 UTC",
   "platforms": {
     "admin": {
       "label": "Admin & Cloud API (Ubuntu)",
@@ -20,7 +20,7 @@
         {
           "file": "01-admin-login.png",
           "description": "Admin Portal login screen with OIDC SSO & Dev Login",
-          "size_bytes": 32247,
+          "size_bytes": 39554,
           "width": 1440,
           "height": 900,
           "from_manifest": true
@@ -28,7 +28,7 @@
         {
           "file": "02-admin-overview-oidc.png",
           "description": "Signed in via Mock OIDC — Overview & Quota dashboard",
-          "size_bytes": 68599,
+          "size_bytes": 70874,
           "width": 1440,
           "height": 900,
           "from_manifest": true
@@ -36,7 +36,7 @@
         {
           "file": "03-admin-projects-items.png",
           "description": "Created Team Cloud project and item",
-          "size_bytes": 72583,
+          "size_bytes": 74557,
           "width": 1440,
           "height": 900,
           "from_manifest": true
@@ -44,7 +44,7 @@
         {
           "file": "04-admin-share-acl.png",
           "description": "Project ACL sharing modal with read-only teammate",
-          "size_bytes": 81849,
+          "size_bytes": 83817,
           "width": 1440,
           "height": 900,
           "from_manifest": true
@@ -52,7 +52,7 @@
         {
           "file": "05-admin-mcp-token.png",
           "description": "Streamable HTTP MCP personal token generated",
-          "size_bytes": 82345,
+          "size_bytes": 84706,
           "width": 1440,
           "height": 900,
           "from_manifest": true
@@ -60,7 +60,7 @@
         {
           "file": "06-admin-members.png",
           "description": "Admin view — Team members and quota controls",
-          "size_bytes": 60463,
+          "size_bytes": 62227,
           "width": 1440,
           "height": 900,
           "from_manifest": true
@@ -68,7 +68,7 @@
         {
           "file": "07-admin-models.png",
           "description": "Admin view — Bailian model catalog and proxy settings",
-          "size_bytes": 63600,
+          "size_bytes": 65649,
           "width": 1440,
           "height": 900,
           "from_manifest": true
@@ -76,7 +76,7 @@
         {
           "file": "08-admin-usage-assets.png",
           "description": "Admin view — Usage ledger and archived voice assets",
-          "size_bytes": 74813,
+          "size_bytes": 76577,
           "width": 1440,
           "height": 900,
           "from_manifest": true
@@ -100,7 +100,7 @@
         {
           "file": "02-windows-workspace.png",
           "description": "Windows Yapper signed-in Team Cloud workspace",
-          "size_bytes": 63938,
+          "size_bytes": 63906,
           "width": 1008,
           "height": 681,
           "from_manifest": true
@@ -108,7 +108,7 @@
         {
           "file": "03-windows-new-project-modal.png",
           "description": "Centered New Cloud Project modal sheet",
-          "size_bytes": 61448,
+          "size_bytes": 61420,
           "width": 1008,
           "height": 681,
           "from_manifest": true
@@ -116,7 +116,7 @@
         {
           "file": "04-windows-project-created.png",
           "description": "Cloud project created and listed in sidebar",
-          "size_bytes": 49391,
+          "size_bytes": 49343,
           "width": 1008,
           "height": 681,
           "from_manifest": true
@@ -124,7 +124,7 @@
         {
           "file": "05-windows-item-detail.png",
           "description": "Synced Team Cloud item opened in Review pane",
-          "size_bytes": 52447,
+          "size_bytes": 52509,
           "width": 1008,
           "height": 681,
           "from_manifest": true
@@ -132,7 +132,7 @@
         {
           "file": "06-windows-settings-account-mcp.png",
           "description": "Settings -> Account showing quota and newly minted MCP token",
-          "size_bytes": 62023,
+          "size_bytes": 61395,
           "width": 1008,
           "height": 681,
           "from_manifest": true
