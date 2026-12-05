@@ -10,27 +10,27 @@
     {
       "file": "02-windows-workspace.png",
       "description": "Windows Yapper signed-in Team Cloud workspace",
-      "bytes": 62137
+      "bytes": 55348
     },
     {
       "file": "03-windows-new-project-modal.png",
       "description": "Centered New Cloud Project modal sheet",
-      "bytes": 62116
+      "bytes": 59932
     },
     {
       "file": "04-windows-project-created.png",
       "description": "Cloud project created and listed in sidebar",
-      "bytes": 49392
+      "bytes": 48295
     },
     {
       "file": "05-windows-item-detail.png",
       "description": "Synced Team Cloud item opened in Review pane with per-frame screenshot note and voice player",
-      "bytes": 55415
+      "bytes": 51133
     },
     {
       "file": "06-windows-settings-account-mcp.png",
       "description": "Settings -> Account showing quota and newly minted MCP token",
-      "bytes": 61429
+      "bytes": 60276
     }
   ]
 }
