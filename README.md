@@ -6,11 +6,11 @@ Automated visual snapshots captured by the E2E verification workflow in [`othori
 
 | Field | Value |
 | :--- | :--- |
-| **Source Commit** | [`661c629`](https://github.com/othorizon/yapper/commit/661c629708b7cbcda11e3af34c9f5726783e3525) (`661c629708b7cbcda11e3af34c9f5726783e3525`) |
-| **Ref / PR** | `main` |
-| **Workflow Run** | [#21 (`47482535425`)](https://github.com/othorizon/yapper/actions/runs/47482535425/attempts/1) |
-| **Event / Actor** | `push` by `othorizon` |
-| **Captured At (UTC)** | `2026-12-05 05:19:32 UTC` |
+| **Source Commit** | [`6d652b7`](https://github.com/othorizon/yapper/commit/6d652b75bdce64233d125c5c6df50622675194d1) (`6d652b75bdce64233d125c5c6df50622675194d1`) |
+| **Ref / PR** | [PR #4](https://github.com/othorizon/yapper/pull/4) (`t3/continue-session-plan`) |
+| **Workflow Run** | [#22 (`47515426799`)](https://github.com/othorizon/yapper/actions/runs/47515426799/attempts/1) |
+| **Event / Actor** | `pull_request` by `othorizon` |
+| **Captured At (UTC)** | `2026-12-05 11:48:04 UTC` |
 | **Total Screenshots** | 19 |
 
 ## Platform Overview
@@ -28,7 +28,7 @@ Automated visual snapshots captured by the E2E verification workflow in [`othori
 <table>
   <tr>
     <td valign="top" width="50%"><a href="./admin/01-admin-login.png"><img src="./admin/01-admin-login.png" alt="Admin Portal login screen with OIDC SSO &amp; Dev Login" width="460" /></a><br /><strong>Admin Portal login screen with OIDC SSO &amp; Dev Login</strong><br /><sub><code>01-admin-login.png</code> · 1440×900 · 44 KB</sub></td>
-    <td valign="top" width="50%"><a href="./admin/02-admin-overview-oidc.png"><img src="./admin/02-admin-overview-oidc.png" alt="Signed in via Mock OIDC — Overview &amp; Quota dashboard" width="460" /></a><br /><strong>Signed in via Mock OIDC — Overview &amp; Quota dashboard</strong><br /><sub><code>02-admin-overview-oidc.png</code> · 1440×900 · 72 KB</sub></td>
+    <td valign="top" width="50%"><a href="./admin/02-admin-overview-oidc.png"><img src="./admin/02-admin-overview-oidc.png" alt="Signed in via Mock OIDC — Overview &amp; Quota dashboard" width="460" /></a><br /><strong>Signed in via Mock OIDC — Overview &amp; Quota dashboard</strong><br /><sub><code>02-admin-overview-oidc.png</code> · 1440×900 · 73 KB</sub></td>
   </tr>
   <tr>
     <td valign="top" width="50%"><a href="./admin/03-admin-projects-items.png"><img src="./admin/03-admin-projects-items.png" alt="Created Team Cloud project and item" width="460" /></a><br /><strong>Created Team Cloud project and item</strong><br /><sub><code>03-admin-projects-items.png</code> · 1440×900 · 76 KB</sub></td>
@@ -58,8 +58,8 @@ Automated visual snapshots captured by the E2E verification workflow in [`othori
     <td valign="top" width="50%"><a href="./windows/04-windows-project-created.png"><img src="./windows/04-windows-project-created.png" alt="Cloud project created and listed in sidebar" width="460" /></a><br /><strong>Cloud project created and listed in sidebar</strong><br /><sub><code>04-windows-project-created.png</code> · 1008×681 · 47 KB</sub></td>
   </tr>
   <tr>
-    <td valign="top" width="50%"><a href="./windows/05-windows-item-detail.png"><img src="./windows/05-windows-item-detail.png" alt="Synced Team Cloud item opened in Review pane with per-frame screenshot note and voice player" width="460" /></a><br /><strong>Synced Team Cloud item opened in Review pane with per-frame screenshot note and voice player</strong><br /><sub><code>05-windows-item-detail.png</code> · 1008×681 · 52 KB</sub></td>
-    <td valign="top" width="50%"><a href="./windows/06-windows-settings-account-mcp.png"><img src="./windows/06-windows-settings-account-mcp.png" alt="Settings -&gt; Account showing quota and newly minted MCP token" width="460" /></a><br /><strong>Settings -&gt; Account showing quota and newly minted MCP token</strong><br /><sub><code>06-windows-settings-account-mcp.png</code> · 1008×681 · 59 KB</sub></td>
+    <td valign="top" width="50%"><a href="./windows/05-windows-item-detail.png"><img src="./windows/05-windows-item-detail.png" alt="Synced Team Cloud item opened in Review pane with per-frame screenshot note and voice player" width="460" /></a><br /><strong>Synced Team Cloud item opened in Review pane with per-frame screenshot note and voice player</strong><br /><sub><code>05-windows-item-detail.png</code> · 1008×681 · 53 KB</sub></td>
+    <td valign="top" width="50%"><a href="./windows/06-windows-settings-account-mcp.png"><img src="./windows/06-windows-settings-account-mcp.png" alt="Settings -&gt; Account showing quota and newly minted MCP token" width="460" /></a><br /><strong>Settings -&gt; Account showing quota and newly minted MCP token</strong><br /><sub><code>06-windows-settings-account-mcp.png</code> · 1008×681 · 58 KB</sub></td>
   </tr>
 </table>
 
