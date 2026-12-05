@@ -6,11 +6,11 @@ Automated visual snapshots captured by the E2E verification workflow in [`othori
 
 | Field | Value |
 | :--- | :--- |
-| **Source Commit** | [`40520e2`](https://github.com/othorizon/yapper/commit/40520e2671c9dd9c015e649231b42026005af32f) (`40520e2671c9dd9c015e649231b42026005af32f`) |
-| **Ref / PR** | [PR #2](https://github.com/othorizon/yapper/pull/2) (`dev`) |
-| **Workflow Run** | [#20 (`47481480090`)](https://github.com/othorizon/yapper/actions/runs/47481480090/attempts/1) |
-| **Event / Actor** | `pull_request` by `othorizon` |
-| **Captured At (UTC)** | `2026-12-05 05:09:56 UTC` |
+| **Source Commit** | [`661c629`](https://github.com/othorizon/yapper/commit/661c629708b7cbcda11e3af34c9f5726783e3525) (`661c629708b7cbcda11e3af34c9f5726783e3525`) |
+| **Ref / PR** | `main` |
+| **Workflow Run** | [#21 (`47482535425`)](https://github.com/othorizon/yapper/actions/runs/47482535425/attempts/1) |
+| **Event / Actor** | `push` by `othorizon` |
+| **Captured At (UTC)** | `2026-12-05 05:19:32 UTC` |
 | **Total Screenshots** | 19 |
 
 ## Platform Overview
@@ -58,7 +58,7 @@ Automated visual snapshots captured by the E2E verification workflow in [`othori
     <td valign="top" width="50%"><a href="./windows/04-windows-project-created.png"><img src="./windows/04-windows-project-created.png" alt="Cloud project created and listed in sidebar" width="460" /></a><br /><strong>Cloud project created and listed in sidebar</strong><br /><sub><code>04-windows-project-created.png</code> · 1008×681 · 47 KB</sub></td>
   </tr>
   <tr>
-    <td valign="top" width="50%"><a href="./windows/05-windows-item-detail.png"><img src="./windows/05-windows-item-detail.png" alt="Synced Team Cloud item opened in Review pane with per-frame screenshot note and voice player" width="460" /></a><br /><strong>Synced Team Cloud item opened in Review pane with per-frame screenshot note and voice player</strong><br /><sub><code>05-windows-item-detail.png</code> · 1008×681 · 50 KB</sub></td>
+    <td valign="top" width="50%"><a href="./windows/05-windows-item-detail.png"><img src="./windows/05-windows-item-detail.png" alt="Synced Team Cloud item opened in Review pane with per-frame screenshot note and voice player" width="460" /></a><br /><strong>Synced Team Cloud item opened in Review pane with per-frame screenshot note and voice player</strong><br /><sub><code>05-windows-item-detail.png</code> · 1008×681 · 52 KB</sub></td>
     <td valign="top" width="50%"><a href="./windows/06-windows-settings-account-mcp.png"><img src="./windows/06-windows-settings-account-mcp.png" alt="Settings -&gt; Account showing quota and newly minted MCP token" width="460" /></a><br /><strong>Settings -&gt; Account showing quota and newly minted MCP token</strong><br /><sub><code>06-windows-settings-account-mcp.png</code> · 1008×681 · 59 KB</sub></td>
   </tr>
 </table>
