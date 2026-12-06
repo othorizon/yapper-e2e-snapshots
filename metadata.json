@@ -7,9 +7,9 @@
   "actor": "othorizon",
   "run_id": "47633360124",
   "run_number": "43",
-  "run_attempt": "1",
-  "run_url": "https://github.com/othorizon/yapper/actions/runs/47633360124/attempts/1",
-  "generated_at": "2026-12-06 09:40:06 UTC",
+  "run_attempt": "2",
+  "run_url": "https://github.com/othorizon/yapper/actions/runs/47633360124/attempts/2",
+  "generated_at": "2026-12-06 09:54:57 UTC",
   "platforms": {
     "admin": {
       "label": "Admin & Cloud API (Ubuntu)",
@@ -93,10 +93,59 @@
     },
     "windows": {
       "label": "Desktop (Windows)",
-      "job_result": "failure",
-      "manifest_found": false,
-      "manifest_ok": null,
-      "screenshots": []
+      "job_result": "success",
+      "manifest_found": true,
+      "manifest_ok": true,
+      "screenshots": [
+        {
+          "file": "01-windows-login-gate.png",
+          "description": "Windows Yapper signed-out Team Cloud Login Gate",
+          "size_bytes": 32443,
+          "width": 420,
+          "height": 580,
+          "from_manifest": true
+        },
+        {
+          "file": "02-windows-workspace.png",
+          "description": "Windows Yapper signed-in Team Cloud workspace",
+          "size_bytes": 55465,
+          "width": 1008,
+          "height": 681,
+          "from_manifest": true
+        },
+        {
+          "file": "03-windows-new-project-modal.png",
+          "description": "Centered New Cloud Project modal sheet",
+          "size_bytes": 57862,
+          "width": 1008,
+          "height": 681,
+          "from_manifest": true
+        },
+        {
+          "file": "04-windows-project-created.png",
+          "description": "Cloud project created and listed in sidebar",
+          "size_bytes": 48253,
+          "width": 1008,
+          "height": 681,
+          "from_manifest": true
+        },
+        {
+          "file": "05-windows-item-detail.png",
+          "description": "Synced Team Cloud item opened in Review pane with per-frame screenshot note and voice player",
+          "size_bytes": 51111,
+          "width": 1008,
+          "height": 681,
+          "from_manifest": true
+        },
+        {
+          "file": "06-windows-settings-account-mcp.png",
+          "description": "Settings -> Account showing quota and newly minted MCP token",
+          "size_bytes": 60883,
+          "width": 1008,
+          "height": 681,
+          "from_manifest": true
+        }
+      ]
     },
     "macos": {
       "label": "Desktop (macOS)",
