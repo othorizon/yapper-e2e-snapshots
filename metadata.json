@@ -1,15 +1,15 @@
 {
   "source_repo": "othorizon/yapper",
-  "source_sha": "8e53607eea546efd13f8e3ef0a23cb6017007baf",
+  "source_sha": "d9f02f760feb56e61931f3287d90d597d27fbbe0",
   "ref_name": "feat/project-centric",
   "event_name": "pull_request",
   "pr_number": "19",
   "actor": "othorizon",
-  "run_id": "47540885419",
-  "run_number": "28",
+  "run_id": "47594119095",
+  "run_number": "33",
   "run_attempt": "1",
-  "run_url": "https://github.com/othorizon/yapper/actions/runs/47540885419/attempts/1",
-  "generated_at": "2026-12-05 16:27:59 UTC",
+  "run_url": "https://github.com/othorizon/yapper/actions/runs/47594119095/attempts/1",
+  "generated_at": "2026-12-06 01:49:56 UTC",
   "platforms": {
     "admin": {
       "label": "Admin & Cloud API (Ubuntu)",
@@ -28,7 +28,7 @@
         {
           "file": "02-admin-overview-oidc.png",
           "description": "02 admin overview oidc",
-          "size_bytes": 73567,
+          "size_bytes": 73745,
           "width": 1440,
           "height": 900,
           "from_manifest": false
@@ -36,7 +36,7 @@
         {
           "file": "03-admin-projects-items.png",
           "description": "03 admin projects items",
-          "size_bytes": 79642,
+          "size_bytes": 83665,
           "width": 1440,
           "height": 900,
           "from_manifest": false
@@ -67,7 +67,7 @@
         {
           "file": "02-macos-main-workspace.png",
           "description": "macOS Yapper.app signed-in Team Cloud workspace",
-          "size_bytes": 89478,
+          "size_bytes": 89257,
           "width": 1320,
           "height": 684,
           "from_manifest": true
@@ -75,7 +75,7 @@
         {
           "file": "02b-macos-item-detail.png",
           "description": "macOS Yapper.app synced item detail showing per-frame screenshot note and voice player",
-          "size_bytes": 57794,
+          "size_bytes": 57732,
           "width": 1320,
           "height": 684,
           "from_manifest": true
@@ -91,7 +91,7 @@
         {
           "file": "04-macos-after-snap.png",
           "description": "macOS Yapper.app main window after fixture Snap capture",
-          "size_bytes": 58077,
+          "size_bytes": 58003,
           "width": 1320,
           "height": 684,
           "from_manifest": true

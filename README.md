@@ -6,11 +6,11 @@ Automated visual snapshots captured by the E2E verification workflow in [`othori
 
 | Field | Value |
 | :--- | :--- |
-| **Source Commit** | [`8e53607`](https://github.com/othorizon/yapper/commit/8e53607eea546efd13f8e3ef0a23cb6017007baf) (`8e53607eea546efd13f8e3ef0a23cb6017007baf`) |
+| **Source Commit** | [`d9f02f7`](https://github.com/othorizon/yapper/commit/d9f02f760feb56e61931f3287d90d597d27fbbe0) (`d9f02f760feb56e61931f3287d90d597d27fbbe0`) |
 | **Ref / PR** | [PR #19](https://github.com/othorizon/yapper/pull/19) (`feat/project-centric`) |
-| **Workflow Run** | [#28 (`47540885419`)](https://github.com/othorizon/yapper/actions/runs/47540885419/attempts/1) |
+| **Workflow Run** | [#33 (`47594119095`)](https://github.com/othorizon/yapper/actions/runs/47594119095/attempts/1) |
 | **Event / Actor** | `pull_request` by `othorizon` |
-| **Captured At (UTC)** | `2026-12-05 16:27:59 UTC` |
+| **Captured At (UTC)** | `2026-12-06 01:49:56 UTC` |
 | **Total Screenshots** | 8 |
 
 ## Platform Overview
@@ -31,7 +31,7 @@ Automated visual snapshots captured by the E2E verification workflow in [`othori
     <td valign="top" width="50%"><a href="./admin/02-admin-overview-oidc.png"><img src="./admin/02-admin-overview-oidc.png" alt="02 admin overview oidc" width="460" /></a><br /><strong>02 admin overview oidc</strong><br /><sub><code>02-admin-overview-oidc.png</code> · 1440×900 · 72 KB · unlisted</sub></td>
   </tr>
   <tr>
-    <td valign="top" width="50%"><a href="./admin/03-admin-projects-items.png"><img src="./admin/03-admin-projects-items.png" alt="03 admin projects items" width="460" /></a><br /><strong>03 admin projects items</strong><br /><sub><code>03-admin-projects-items.png</code> · 1440×900 · 78 KB · unlisted</sub></td>
+    <td valign="top" width="50%"><a href="./admin/03-admin-projects-items.png"><img src="./admin/03-admin-projects-items.png" alt="03 admin projects items" width="460" /></a><br /><strong>03 admin projects items</strong><br /><sub><code>03-admin-projects-items.png</code> · 1440×900 · 82 KB · unlisted</sub></td>
     <td width="50%"></td>
   </tr>
 </table>
