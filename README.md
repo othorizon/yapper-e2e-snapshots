@@ -6,19 +6,19 @@ Automated visual snapshots captured by the E2E verification workflow in [`othori
 
 | Field | Value |
 | :--- | :--- |
-| **Source Commit** | [`b492d8b`](https://github.com/othorizon/yapper/commit/b492d8b899dcfcf940dae80e41c31d74283e94af) (`b492d8b899dcfcf940dae80e41c31d74283e94af`) |
-| **Ref / PR** | [PR #19](https://github.com/othorizon/yapper/pull/19) (`feat/project-centric`) |
-| **Workflow Run** | [#42 (`47602592830`)](https://github.com/othorizon/yapper/actions/runs/47602592830/attempts/1) |
+| **Source Commit** | [`1b68ba8`](https://github.com/othorizon/yapper/commit/1b68ba8ebc6297d0495032d412eb0ff91fc7cadb) (`1b68ba8ebc6297d0495032d412eb0ff91fc7cadb`) |
+| **Ref / PR** | [PR #20](https://github.com/othorizon/yapper/pull/20) (`feat/desktop-updates`) |
+| **Workflow Run** | [#43 (`47633360124`)](https://github.com/othorizon/yapper/actions/runs/47633360124/attempts/1) |
 | **Event / Actor** | `pull_request` by `othorizon` |
-| **Captured At (UTC)** | `2026-12-06 03:28:17 UTC` |
-| **Total Screenshots** | 20 |
+| **Captured At (UTC)** | `2026-12-06 09:40:06 UTC` |
+| **Total Screenshots** | 14 |
 
 ## Platform Overview
 
 | Platform | Job Result | Manifest | Screenshots |
 | :--- | :--- | :--- | ---: |
 | [Admin & Cloud API (Ubuntu)](#admin--cloud-api-ubuntu) | ✅ Passed | `present` | 9 |
-| [Desktop (Windows)](#desktop-windows) | ✅ Passed | `present` | 6 |
+| [Desktop (Windows)](#desktop-windows) | ❌ Failed | `missing` | 0 |
 | [Desktop (macOS)](#desktop-macos) | ✅ Passed | `present` | 5 |
 
 ## Admin & Cloud API (Ubuntu)
@@ -27,7 +27,7 @@ Automated visual snapshots captured by the E2E verification workflow in [`othori
 
 <table>
   <tr>
-    <td valign="top" width="50%"><a href="./admin/01-admin-login.png"><img src="./admin/01-admin-login.png" alt="Admin Portal login screen with OIDC SSO &amp; Dev Login" width="460" /></a><br /><strong>Admin Portal login screen with OIDC SSO &amp; Dev Login</strong><br /><sub><code>01-admin-login.png</code> · 1440×900 · 40 KB</sub></td>
+    <td valign="top" width="50%"><a href="./admin/01-admin-login.png"><img src="./admin/01-admin-login.png" alt="Admin Portal login screen with OIDC SSO &amp; Dev Login" width="460" /></a><br /><strong>Admin Portal login screen with OIDC SSO &amp; Dev Login</strong><br /><sub><code>01-admin-login.png</code> · 1440×900 · 31 KB</sub></td>
     <td valign="top" width="50%"><a href="./admin/02-admin-overview-oidc.png"><img src="./admin/02-admin-overview-oidc.png" alt="Signed in via Mock OIDC — Overview &amp; Quota dashboard" width="460" /></a><br /><strong>Signed in via Mock OIDC — Overview &amp; Quota dashboard</strong><br /><sub><code>02-admin-overview-oidc.png</code> · 1440×900 · 73 KB</sub></td>
   </tr>
   <tr>
@@ -50,22 +50,9 @@ Automated visual snapshots captured by the E2E verification workflow in [`othori
 
 ## Desktop (Windows)
 
-**Status:** ✅ Passed · **Screenshots:** 6
+**Status:** ❌ Failed · **Screenshots:** 0
 
-<table>
-  <tr>
-    <td valign="top" width="50%"><a href="./windows/01-windows-login-gate.png"><img src="./windows/01-windows-login-gate.png" alt="Windows Yapper signed-out Team Cloud Login Gate" width="460" /></a><br /><strong>Windows Yapper signed-out Team Cloud Login Gate</strong><br /><sub><code>01-windows-login-gate.png</code> · 420×580 · 32 KB</sub></td>
-    <td valign="top" width="50%"><a href="./windows/02-windows-workspace.png"><img src="./windows/02-windows-workspace.png" alt="Windows Yapper signed-in Team Cloud workspace" width="460" /></a><br /><strong>Windows Yapper signed-in Team Cloud workspace</strong><br /><sub><code>02-windows-workspace.png</code> · 1008×681 · 54 KB</sub></td>
-  </tr>
-  <tr>
-    <td valign="top" width="50%"><a href="./windows/03-windows-new-project-modal.png"><img src="./windows/03-windows-new-project-modal.png" alt="Centered New Cloud Project modal sheet" width="460" /></a><br /><strong>Centered New Cloud Project modal sheet</strong><br /><sub><code>03-windows-new-project-modal.png</code> · 1008×681 · 56 KB</sub></td>
-    <td valign="top" width="50%"><a href="./windows/04-windows-project-created.png"><img src="./windows/04-windows-project-created.png" alt="Cloud project created and listed in sidebar" width="460" /></a><br /><strong>Cloud project created and listed in sidebar</strong><br /><sub><code>04-windows-project-created.png</code> · 1008×681 · 47 KB</sub></td>
-  </tr>
-  <tr>
-    <td valign="top" width="50%"><a href="./windows/05-windows-item-detail.png"><img src="./windows/05-windows-item-detail.png" alt="Synced Team Cloud item opened in Review pane with per-frame screenshot note and voice player" width="460" /></a><br /><strong>Synced Team Cloud item opened in Review pane with per-frame screenshot note and voice player</strong><br /><sub><code>05-windows-item-detail.png</code> · 1008×681 · 50 KB</sub></td>
-    <td valign="top" width="50%"><a href="./windows/06-windows-settings-account-mcp.png"><img src="./windows/06-windows-settings-account-mcp.png" alt="Settings -&gt; Account showing quota and newly minted MCP token" width="460" /></a><br /><strong>Settings -&gt; Account showing quota and newly minted MCP token</strong><br /><sub><code>06-windows-settings-account-mcp.png</code> · 1008×681 · 59 KB</sub></td>
-  </tr>
-</table>
+_No screenshots captured for this platform in this run. Inspect the workflow artifact logs for details._
 
 ## Desktop (macOS)
 
