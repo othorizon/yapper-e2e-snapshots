@@ -6,11 +6,11 @@ Automated visual snapshots captured by the E2E verification workflow in [`othori
 
 | Field | Value |
 | :--- | :--- |
-| **Source Commit** | [`0914ca5`](https://github.com/othorizon/yapper/commit/0914ca509936c5e4ae06c34ca06428f871fc6db5) (`0914ca509936c5e4ae06c34ca06428f871fc6db5`) |
+| **Source Commit** | [`b492d8b`](https://github.com/othorizon/yapper/commit/b492d8b899dcfcf940dae80e41c31d74283e94af) (`b492d8b899dcfcf940dae80e41c31d74283e94af`) |
 | **Ref / PR** | [PR #19](https://github.com/othorizon/yapper/pull/19) (`feat/project-centric`) |
-| **Workflow Run** | [#39 (`47599773371`)](https://github.com/othorizon/yapper/actions/runs/47599773371/attempts/1) |
+| **Workflow Run** | [#42 (`47602592830`)](https://github.com/othorizon/yapper/actions/runs/47602592830/attempts/1) |
 | **Event / Actor** | `pull_request` by `othorizon` |
-| **Captured At (UTC)** | `2026-12-06 02:55:25 UTC` |
+| **Captured At (UTC)** | `2026-12-06 03:28:17 UTC` |
 | **Total Screenshots** | 20 |
 
 ## Platform Overview
@@ -27,15 +27,15 @@ Automated visual snapshots captured by the E2E verification workflow in [`othori
 
 <table>
   <tr>
-    <td valign="top" width="50%"><a href="./admin/01-admin-login.png"><img src="./admin/01-admin-login.png" alt="Admin Portal login screen with OIDC SSO &amp; Dev Login" width="460" /></a><br /><strong>Admin Portal login screen with OIDC SSO &amp; Dev Login</strong><br /><sub><code>01-admin-login.png</code> · 1440×900 · 44 KB</sub></td>
-    <td valign="top" width="50%"><a href="./admin/02-admin-overview-oidc.png"><img src="./admin/02-admin-overview-oidc.png" alt="Signed in via Mock OIDC — Overview &amp; Quota dashboard" width="460" /></a><br /><strong>Signed in via Mock OIDC — Overview &amp; Quota dashboard</strong><br /><sub><code>02-admin-overview-oidc.png</code> · 1440×900 · 74 KB</sub></td>
+    <td valign="top" width="50%"><a href="./admin/01-admin-login.png"><img src="./admin/01-admin-login.png" alt="Admin Portal login screen with OIDC SSO &amp; Dev Login" width="460" /></a><br /><strong>Admin Portal login screen with OIDC SSO &amp; Dev Login</strong><br /><sub><code>01-admin-login.png</code> · 1440×900 · 40 KB</sub></td>
+    <td valign="top" width="50%"><a href="./admin/02-admin-overview-oidc.png"><img src="./admin/02-admin-overview-oidc.png" alt="Signed in via Mock OIDC — Overview &amp; Quota dashboard" width="460" /></a><br /><strong>Signed in via Mock OIDC — Overview &amp; Quota dashboard</strong><br /><sub><code>02-admin-overview-oidc.png</code> · 1440×900 · 73 KB</sub></td>
   </tr>
   <tr>
-    <td valign="top" width="50%"><a href="./admin/03-admin-projects-items.png"><img src="./admin/03-admin-projects-items.png" alt="Created Team Cloud project and item" width="460" /></a><br /><strong>Created Team Cloud project and item</strong><br /><sub><code>03-admin-projects-items.png</code> · 1440×900 · 83 KB</sub></td>
-    <td valign="top" width="50%"><a href="./admin/04-admin-share-acl.png"><img src="./admin/04-admin-share-acl.png" alt="Project settings modal — invite-only visibility, daily report switch, and read-only teammate ACL" width="460" /></a><br /><strong>Project settings modal — invite-only visibility, daily report switch, and read-only teammate ACL</strong><br /><sub><code>04-admin-share-acl.png</code> · 1440×900 · 103 KB</sub></td>
+    <td valign="top" width="50%"><a href="./admin/03-admin-projects-items.png"><img src="./admin/03-admin-projects-items.png" alt="Created Team Cloud project and item" width="460" /></a><br /><strong>Created Team Cloud project and item</strong><br /><sub><code>03-admin-projects-items.png</code> · 1440×900 · 82 KB</sub></td>
+    <td valign="top" width="50%"><a href="./admin/04-admin-share-acl.png"><img src="./admin/04-admin-share-acl.png" alt="Project settings modal — invite-only visibility, daily report switch, and read-only teammate ACL" width="460" /></a><br /><strong>Project settings modal — invite-only visibility, daily report switch, and read-only teammate ACL</strong><br /><sub><code>04-admin-share-acl.png</code> · 1440×900 · 102 KB</sub></td>
   </tr>
   <tr>
-    <td valign="top" width="50%"><a href="./admin/05-admin-mcp-token.png"><img src="./admin/05-admin-mcp-token.png" alt="Streamable HTTP MCP personal token generated" width="460" /></a><br /><strong>Streamable HTTP MCP personal token generated</strong><br /><sub><code>05-admin-mcp-token.png</code> · 1440×900 · 86 KB</sub></td>
+    <td valign="top" width="50%"><a href="./admin/05-admin-mcp-token.png"><img src="./admin/05-admin-mcp-token.png" alt="Streamable HTTP MCP personal token generated" width="460" /></a><br /><strong>Streamable HTTP MCP personal token generated</strong><br /><sub><code>05-admin-mcp-token.png</code> · 1440×900 · 85 KB</sub></td>
     <td valign="top" width="50%"><a href="./admin/06-admin-members.png"><img src="./admin/06-admin-members.png" alt="Admin view — Team members and quota controls" width="460" /></a><br /><strong>Admin view — Team members and quota controls</strong><br /><sub><code>06-admin-members.png</code> · 1440×900 · 65 KB</sub></td>
   </tr>
   <tr>
@@ -43,7 +43,7 @@ Automated visual snapshots captured by the E2E verification workflow in [`othori
     <td valign="top" width="50%"><a href="./admin/08-admin-all-projects.png"><img src="./admin/08-admin-all-projects.png" alt="Admin console — All projects (including private) with reports, overview, and notes" width="460" /></a><br /><strong>Admin console — All projects (including private) with reports, overview, and notes</strong><br /><sub><code>08-admin-all-projects.png</code> · 1440×900 · 82 KB</sub></td>
   </tr>
   <tr>
-    <td valign="top" width="50%"><a href="./admin/09-admin-usage-assets.png"><img src="./admin/09-admin-usage-assets.png" alt="Admin view — Usage ledger and archived voice assets" width="460" /></a><br /><strong>Admin view — Usage ledger and archived voice assets</strong><br /><sub><code>09-admin-usage-assets.png</code> · 1440×900 · 93 KB</sub></td>
+    <td valign="top" width="50%"><a href="./admin/09-admin-usage-assets.png"><img src="./admin/09-admin-usage-assets.png" alt="Admin view — Usage ledger and archived voice assets" width="460" /></a><br /><strong>Admin view — Usage ledger and archived voice assets</strong><br /><sub><code>09-admin-usage-assets.png</code> · 1440×900 · 92 KB</sub></td>
     <td width="50%"></td>
   </tr>
 </table>

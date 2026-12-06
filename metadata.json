@@ -1,15 +1,15 @@
 {
   "source_repo": "othorizon/yapper",
-  "source_sha": "0914ca509936c5e4ae06c34ca06428f871fc6db5",
+  "source_sha": "b492d8b899dcfcf940dae80e41c31d74283e94af",
   "ref_name": "feat/project-centric",
   "event_name": "pull_request",
   "pr_number": "19",
   "actor": "othorizon",
-  "run_id": "47599773371",
-  "run_number": "39",
+  "run_id": "47602592830",
+  "run_number": "42",
   "run_attempt": "1",
-  "run_url": "https://github.com/othorizon/yapper/actions/runs/47599773371/attempts/1",
-  "generated_at": "2026-12-06 02:55:25 UTC",
+  "run_url": "https://github.com/othorizon/yapper/actions/runs/47602592830/attempts/1",
+  "generated_at": "2026-12-06 03:28:17 UTC",
   "platforms": {
     "admin": {
       "label": "Admin & Cloud API (Ubuntu)",
@@ -20,7 +20,7 @@
         {
           "file": "01-admin-login.png",
           "description": "Admin Portal login screen with OIDC SSO & Dev Login",
-          "size_bytes": 44801,
+          "size_bytes": 40776,
           "width": 1440,
           "height": 900,
           "from_manifest": true
@@ -28,7 +28,7 @@
         {
           "file": "02-admin-overview-oidc.png",
           "description": "Signed in via Mock OIDC — Overview & Quota dashboard",
-          "size_bytes": 75376,
+          "size_bytes": 74417,
           "width": 1440,
           "height": 900,
           "from_manifest": true
@@ -36,7 +36,7 @@
         {
           "file": "03-admin-projects-items.png",
           "description": "Created Team Cloud project and item",
-          "size_bytes": 85310,
+          "size_bytes": 84412,
           "width": 1440,
           "height": 900,
           "from_manifest": true
@@ -44,7 +44,7 @@
         {
           "file": "04-admin-share-acl.png",
           "description": "Project settings modal — invite-only visibility, daily report switch, and read-only teammate ACL",
-          "size_bytes": 105057,
+          "size_bytes": 104301,
           "width": 1440,
           "height": 900,
           "from_manifest": true
@@ -52,7 +52,7 @@
         {
           "file": "05-admin-mcp-token.png",
           "description": "Streamable HTTP MCP personal token generated",
-          "size_bytes": 88152,
+          "size_bytes": 86810,
           "width": 1440,
           "height": 900,
           "from_manifest": true
@@ -60,7 +60,7 @@
         {
           "file": "06-admin-members.png",
           "description": "Admin view — Team members and quota controls",
-          "size_bytes": 66881,
+          "size_bytes": 66150,
           "width": 1440,
           "height": 900,
           "from_manifest": true
@@ -68,7 +68,7 @@
         {
           "file": "07-admin-models.png",
           "description": "Admin view — Bailian model catalog and proxy settings",
-          "size_bytes": 70001,
+          "size_bytes": 69181,
           "width": 1440,
           "height": 900,
           "from_manifest": true
@@ -76,7 +76,7 @@
         {
           "file": "08-admin-all-projects.png",
           "description": "Admin console — All projects (including private) with reports, overview, and notes",
-          "size_bytes": 84468,
+          "size_bytes": 83707,
           "width": 1440,
           "height": 900,
           "from_manifest": true
@@ -84,7 +84,7 @@
         {
           "file": "09-admin-usage-assets.png",
           "description": "Admin view — Usage ledger and archived voice assets",
-          "size_bytes": 95021,
+          "size_bytes": 94280,
           "width": 1440,
           "height": 900,
           "from_manifest": true
@@ -108,7 +108,7 @@
         {
           "file": "02-windows-workspace.png",
           "description": "Windows Yapper signed-in Team Cloud workspace",
-          "size_bytes": 55627,
+          "size_bytes": 55254,
           "width": 1008,
           "height": 681,
           "from_manifest": true
@@ -116,7 +116,7 @@
         {
           "file": "03-windows-new-project-modal.png",
           "description": "Centered New Cloud Project modal sheet",
-          "size_bytes": 57847,
+          "size_bytes": 57846,
           "width": 1008,
           "height": 681,
           "from_manifest": true
@@ -124,7 +124,7 @@
         {
           "file": "04-windows-project-created.png",
           "description": "Cloud project created and listed in sidebar",
-          "size_bytes": 48264,
+          "size_bytes": 48302,
           "width": 1008,
           "height": 681,
           "from_manifest": true
@@ -132,7 +132,7 @@
         {
           "file": "05-windows-item-detail.png",
           "description": "Synced Team Cloud item opened in Review pane with per-frame screenshot note and voice player",
-          "size_bytes": 50809,
+          "size_bytes": 51048,
           "width": 1008,
           "height": 681,
           "from_manifest": true
@@ -140,7 +140,7 @@
         {
           "file": "06-windows-settings-account-mcp.png",
           "description": "Settings -> Account showing quota and newly minted MCP token",
-          "size_bytes": 60867,
+          "size_bytes": 60723,
           "width": 1008,
           "height": 681,
           "from_manifest": true
@@ -164,7 +164,7 @@
         {
           "file": "02-macos-main-workspace.png",
           "description": "macOS Yapper.app signed-in Team Cloud workspace",
-          "size_bytes": 89437,
+          "size_bytes": 89459,
           "width": 1320,
           "height": 684,
           "from_manifest": true
@@ -172,7 +172,7 @@
         {
           "file": "02b-macos-item-detail.png",
           "description": "macOS Yapper.app synced item detail showing per-frame screenshot note and voice player",
-          "size_bytes": 57835,
+          "size_bytes": 57686,
           "width": 1320,
           "height": 684,
           "from_manifest": true
@@ -188,7 +188,7 @@
         {
           "file": "04-macos-after-snap.png",
           "description": "macOS Yapper.app main window after fixture Snap capture",
-          "size_bytes": 58117,
+          "size_bytes": 57958,
           "width": 1320,
           "height": 684,
           "from_manifest": true
