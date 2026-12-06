@@ -32,7 +32,11 @@
       "description": "Admin view — Bailian model catalog and proxy settings"
     },
     {
-      "file": "08-admin-usage-assets.png",
+      "file": "08-admin-all-projects.png",
+      "description": "Admin console — All projects (including private) with reports, overview, and notes"
+    },
+    {
+      "file": "09-admin-usage-assets.png",
       "description": "Admin view — Usage ledger and archived voice assets"
     }
   ]

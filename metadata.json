@@ -1,15 +1,15 @@
 {
   "source_repo": "othorizon/yapper",
-  "source_sha": "ed73bc7ae9db15bda1387a93c6b25ba4e4f61041",
+  "source_sha": "499a51d8422d2ede1c915b6c543b6bfcc6a9ce33",
   "ref_name": "feat/project-centric",
   "event_name": "pull_request",
   "pr_number": "19",
   "actor": "othorizon",
-  "run_id": "47597137560",
-  "run_number": "36",
+  "run_id": "47598600919",
+  "run_number": "37",
   "run_attempt": "1",
-  "run_url": "https://github.com/othorizon/yapper/actions/runs/47597137560/attempts/1",
-  "generated_at": "2026-12-06 02:24:31 UTC",
+  "run_url": "https://github.com/othorizon/yapper/actions/runs/47598600919/attempts/1",
+  "generated_at": "2026-12-06 02:40:34 UTC",
   "platforms": {
     "admin": {
       "label": "Admin & Cloud API (Ubuntu)",
@@ -20,7 +20,7 @@
         {
           "file": "01-admin-login.png",
           "description": "Admin Portal login screen with OIDC SSO & Dev Login",
-          "size_bytes": 40781,
+          "size_bytes": 44801,
           "width": 1440,
           "height": 900,
           "from_manifest": true
@@ -28,7 +28,7 @@
         {
           "file": "02-admin-overview-oidc.png",
           "description": "Signed in via Mock OIDC — Overview & Quota dashboard",
-          "size_bytes": 73310,
+          "size_bytes": 75080,
           "width": 1440,
           "height": 900,
           "from_manifest": true
@@ -36,7 +36,7 @@
         {
           "file": "03-admin-projects-items.png",
           "description": "Created Team Cloud project and item",
-          "size_bytes": 83267,
+          "size_bytes": 85169,
           "width": 1440,
           "height": 900,
           "from_manifest": true
@@ -44,7 +44,7 @@
         {
           "file": "04-admin-share-acl.png",
           "description": "Project settings modal — invite-only visibility, daily report switch, and read-only teammate ACL",
-          "size_bytes": 101881,
+          "size_bytes": 103959,
           "width": 1440,
           "height": 900,
           "from_manifest": true
@@ -52,7 +52,7 @@
         {
           "file": "05-admin-mcp-token.png",
           "description": "Streamable HTTP MCP personal token generated",
-          "size_bytes": 87597,
+          "size_bytes": 86384,
           "width": 1440,
           "height": 900,
           "from_manifest": true
@@ -60,7 +60,7 @@
         {
           "file": "06-admin-members.png",
           "description": "Admin view — Team members and quota controls",
-          "size_bytes": 64880,
+          "size_bytes": 66881,
           "width": 1440,
           "height": 900,
           "from_manifest": true
@@ -68,15 +68,23 @@
         {
           "file": "07-admin-models.png",
           "description": "Admin view — Bailian model catalog and proxy settings",
-          "size_bytes": 68010,
+          "size_bytes": 70001,
           "width": 1440,
           "height": 900,
           "from_manifest": true
         },
         {
-          "file": "08-admin-usage-assets.png",
+          "file": "08-admin-all-projects.png",
+          "description": "Admin console — All projects (including private) with reports, overview, and notes",
+          "size_bytes": 84537,
+          "width": 1440,
+          "height": 900,
+          "from_manifest": true
+        },
+        {
+          "file": "09-admin-usage-assets.png",
           "description": "Admin view — Usage ledger and archived voice assets",
-          "size_bytes": 90749,
+          "size_bytes": 95170,
           "width": 1440,
           "height": 900,
           "from_manifest": true
@@ -108,7 +116,7 @@
         {
           "file": "01-macos-login-gate.png",
           "description": "macOS Yapper.app signed-out Team Cloud Login Gate",
-          "size_bytes": 27853,
+          "size_bytes": 28963,
           "width": 392,
           "height": 261,
           "from_manifest": true
@@ -116,7 +124,7 @@
         {
           "file": "02-macos-main-workspace.png",
           "description": "macOS Yapper.app signed-in Team Cloud workspace",
-          "size_bytes": 89390,
+          "size_bytes": 89432,
           "width": 1320,
           "height": 684,
           "from_manifest": true
@@ -124,7 +132,7 @@
         {
           "file": "02b-macos-item-detail.png",
           "description": "macOS Yapper.app synced item detail showing per-frame screenshot note and voice player",
-          "size_bytes": 57808,
+          "size_bytes": 57750,
           "width": 1320,
           "height": 684,
           "from_manifest": true
@@ -132,7 +140,7 @@
         {
           "file": "03-macos-settings-account.png",
           "description": "macOS Yapper.app Settings -> Account pane",
-          "size_bytes": 72534,
+          "size_bytes": 74594,
           "width": 860,
           "height": 620,
           "from_manifest": true
@@ -140,7 +148,7 @@
         {
           "file": "04-macos-after-snap.png",
           "description": "macOS Yapper.app main window after fixture Snap capture",
-          "size_bytes": 58087,
+          "size_bytes": 58028,
           "width": 1320,
           "height": 684,
           "from_manifest": true
