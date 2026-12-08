@@ -6,11 +6,11 @@ Automated visual snapshots captured by the E2E verification workflow in [`othori
 
 | Field | Value |
 | :--- | :--- |
-| **Source Commit** | [`af15ab4`](https://github.com/othorizon/yapper/commit/af15ab4b55dc0226d8ab32d2cf59b03259692fbe) (`af15ab4b55dc0226d8ab32d2cf59b03259692fbe`) |
-| **Ref / PR** | [PR #31](https://github.com/othorizon/yapper/pull/31) (`cursor/python-tests-and-ruff-ci-e2b8`) |
-| **Workflow Run** | [#60 (`48018260507`)](https://github.com/othorizon/yapper/actions/runs/48018260507/attempts/1) |
+| **Source Commit** | [`956aef4`](https://github.com/othorizon/yapper/commit/956aef409ce1df46a09cb069febc42fa96cc3049) (`956aef409ce1df46a09cb069febc42fa96cc3049`) |
+| **Ref / PR** | [PR #25](https://github.com/othorizon/yapper/pull/25) (`cursor/copy-check-enforce-glossary-and-portal-i18n-e2b8`) |
+| **Workflow Run** | [#59 (`48018148690`)](https://github.com/othorizon/yapper/actions/runs/48018148690/attempts/1) |
 | **Event / Actor** | `pull_request` by `othorizon` |
-| **Captured At (UTC)** | `2026-12-08 08:29:43 UTC` |
+| **Captured At (UTC)** | `2026-12-08 08:38:23 UTC` |
 | **Total Screenshots** | 20 |
 
 ## Platform Overview
@@ -63,7 +63,7 @@ Automated visual snapshots captured by the E2E verification workflow in [`othori
   </tr>
   <tr>
     <td valign="top" width="50%"><a href="./windows/05-windows-item-detail.png"><img src="./windows/05-windows-item-detail.png" alt="Synced Team Cloud item opened in Review pane with per-frame screenshot note and voice player" width="460" /></a><br /><strong>Synced Team Cloud item opened in Review pane with per-frame screenshot note and voice player</strong><br /><sub><code>05-windows-item-detail.png</code> · 1008×681 · 50 KB</sub></td>
-    <td valign="top" width="50%"><a href="./windows/06-windows-settings-account-mcp.png"><img src="./windows/06-windows-settings-account-mcp.png" alt="Settings -&gt; Account showing quota and newly minted MCP token" width="460" /></a><br /><strong>Settings -&gt; Account showing quota and newly minted MCP token</strong><br /><sub><code>06-windows-settings-account-mcp.png</code> · 1008×681 · 60 KB</sub></td>
+    <td valign="top" width="50%"><a href="./windows/06-windows-settings-account-mcp.png"><img src="./windows/06-windows-settings-account-mcp.png" alt="Settings -&gt; Account showing quota and newly minted MCP token" width="460" /></a><br /><strong>Settings -&gt; Account showing quota and newly minted MCP token</strong><br /><sub><code>06-windows-settings-account-mcp.png</code> · 1008×681 · 59 KB</sub></td>
   </tr>
 </table>
 
