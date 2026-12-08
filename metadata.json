@@ -1,15 +1,15 @@
 {
   "source_repo": "othorizon/yapper",
-  "source_sha": "b64fa6d284cad53b2cc152ac54da11b2e0dcb3bc",
-  "ref_name": "cursor/remove-stale-claude-scratch-e2b8",
+  "source_sha": "1dcbeea8f521fe4626a9eb7aa620511b98e5cf81",
+  "ref_name": "dev",
   "event_name": "pull_request",
-  "pr_number": "28",
+  "pr_number": "29",
   "actor": "othorizon",
-  "run_id": "48003454610",
-  "run_number": "55",
+  "run_id": "48012721474",
+  "run_number": "56",
   "run_attempt": "1",
-  "run_url": "https://github.com/othorizon/yapper/actions/runs/48003454610/attempts/1",
-  "generated_at": "2026-12-08 06:42:45 UTC",
+  "run_url": "https://github.com/othorizon/yapper/actions/runs/48012721474/attempts/1",
+  "generated_at": "2026-12-08 07:49:24 UTC",
   "platforms": {
     "admin": {
       "label": "Admin & Cloud API (Ubuntu)",
@@ -28,7 +28,7 @@
         {
           "file": "02-admin-overview-oidc.png",
           "description": "Signed in via Mock OIDC — Overview & Quota dashboard",
-          "size_bytes": 76895,
+          "size_bytes": 76512,
           "width": 1440,
           "height": 900,
           "from_manifest": true
@@ -36,7 +36,7 @@
         {
           "file": "03-admin-projects-items.png",
           "description": "Created Team Cloud project and item",
-          "size_bytes": 84699,
+          "size_bytes": 84732,
           "width": 1440,
           "height": 900,
           "from_manifest": true
@@ -52,7 +52,7 @@
         {
           "file": "05-admin-mcp-token.png",
           "description": "Streamable HTTP MCP personal token generated",
-          "size_bytes": 87474,
+          "size_bytes": 87627,
           "width": 1440,
           "height": 900,
           "from_manifest": true
@@ -84,7 +84,7 @@
         {
           "file": "09-admin-usage-assets.png",
           "description": "Admin view — Usage ledger and archived voice assets",
-          "size_bytes": 96400,
+          "size_bytes": 96139,
           "width": 1440,
           "height": 900,
           "from_manifest": true
@@ -108,7 +108,7 @@
         {
           "file": "02-windows-workspace.png",
           "description": "Windows Yapper signed-in Team Cloud workspace",
-          "size_bytes": 55576,
+          "size_bytes": 55350,
           "width": 1008,
           "height": 681,
           "from_manifest": true
@@ -116,7 +116,7 @@
         {
           "file": "03-windows-new-project-modal.png",
           "description": "Centered New Cloud Project modal sheet",
-          "size_bytes": 61357,
+          "size_bytes": 61611,
           "width": 1008,
           "height": 681,
           "from_manifest": true
@@ -124,7 +124,7 @@
         {
           "file": "04-windows-project-created.png",
           "description": "Cloud project created and listed in sidebar",
-          "size_bytes": 48264,
+          "size_bytes": 48299,
           "width": 1008,
           "height": 681,
           "from_manifest": true
@@ -132,7 +132,7 @@
         {
           "file": "05-windows-item-detail.png",
           "description": "Synced Team Cloud item opened in Review pane with per-frame screenshot note and voice player",
-          "size_bytes": 54164,
+          "size_bytes": 51220,
           "width": 1008,
           "height": 681,
           "from_manifest": true
@@ -140,7 +140,7 @@
         {
           "file": "06-windows-settings-account-mcp.png",
           "description": "Settings -> Account showing quota and newly minted MCP token",
-          "size_bytes": 60606,
+          "size_bytes": 60620,
           "width": 1008,
           "height": 681,
           "from_manifest": true
@@ -164,7 +164,7 @@
         {
           "file": "02-macos-main-workspace.png",
           "description": "macOS Yapper.app signed-in Team Cloud workspace",
-          "size_bytes": 89282,
+          "size_bytes": 89351,
           "width": 1320,
           "height": 684,
           "from_manifest": true
@@ -172,7 +172,7 @@
         {
           "file": "02b-macos-item-detail.png",
           "description": "macOS Yapper.app synced item detail showing per-frame screenshot note and voice player",
-          "size_bytes": 57573,
+          "size_bytes": 57775,
           "width": 1320,
           "height": 684,
           "from_manifest": true
@@ -188,7 +188,7 @@
         {
           "file": "04-macos-after-snap.png",
           "description": "macOS Yapper.app main window after fixture Snap capture",
-          "size_bytes": 57842,
+          "size_bytes": 58055,
           "width": 1320,
           "height": 684,
           "from_manifest": true
