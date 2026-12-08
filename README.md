@@ -6,11 +6,11 @@ Automated visual snapshots captured by the E2E verification workflow in [`othori
 
 | Field | Value |
 | :--- | :--- |
-| **Source Commit** | [`9b46069`](https://github.com/othorizon/yapper/commit/9b46069486af28568fdbaaae3cceec4516639147) (`9b46069486af28568fdbaaae3cceec4516639147`) |
-| **Ref / PR** | [PR #25](https://github.com/othorizon/yapper/pull/25) (`cursor/copy-check-enforce-glossary-and-portal-i18n-e2b8`) |
-| **Workflow Run** | [#52 (`47969699124`)](https://github.com/othorizon/yapper/actions/runs/47969699124/attempts/1) |
+| **Source Commit** | [`545cbdb`](https://github.com/othorizon/yapper/commit/545cbdb185991c386094ea0718d1d156416fdd3c) (`545cbdb185991c386094ea0718d1d156416fdd3c`) |
+| **Ref / PR** | [PR #26](https://github.com/othorizon/yapper/pull/26) (`cursor/admin-e2e-stable-testid-selectors-e2b8`) |
+| **Workflow Run** | [#53 (`47970404965`)](https://github.com/othorizon/yapper/actions/runs/47970404965/attempts/1) |
 | **Event / Actor** | `pull_request` by `othorizon` |
-| **Captured At (UTC)** | `2026-12-08 02:30:23 UTC` |
+| **Captured At (UTC)** | `2026-12-08 02:31:44 UTC` |
 | **Total Screenshots** | 20 |
 
 ## Platform Overview
@@ -35,7 +35,7 @@ Automated visual snapshots captured by the E2E verification workflow in [`othori
     <td valign="top" width="50%"><a href="./admin/04-admin-share-acl.png"><img src="./admin/04-admin-share-acl.png" alt="Project settings modal — invite-only visibility, daily report switch, and read-only teammate ACL" width="460" /></a><br /><strong>Project settings modal — invite-only visibility, daily report switch, and read-only teammate ACL</strong><br /><sub><code>04-admin-share-acl.png</code> · 1440×900 · 109 KB</sub></td>
   </tr>
   <tr>
-    <td valign="top" width="50%"><a href="./admin/05-admin-mcp-token.png"><img src="./admin/05-admin-mcp-token.png" alt="Streamable HTTP MCP personal token generated" width="460" /></a><br /><strong>Streamable HTTP MCP personal token generated</strong><br /><sub><code>05-admin-mcp-token.png</code> · 1440×900 · 86 KB</sub></td>
+    <td valign="top" width="50%"><a href="./admin/05-admin-mcp-token.png"><img src="./admin/05-admin-mcp-token.png" alt="Streamable HTTP MCP personal token generated" width="460" /></a><br /><strong>Streamable HTTP MCP personal token generated</strong><br /><sub><code>05-admin-mcp-token.png</code> · 1440×900 · 87 KB</sub></td>
     <td valign="top" width="50%"><a href="./admin/06-admin-members.png"><img src="./admin/06-admin-members.png" alt="Admin view — Team members and quota controls" width="460" /></a><br /><strong>Admin view — Team members and quota controls</strong><br /><sub><code>06-admin-members.png</code> · 1440×900 · 68 KB</sub></td>
   </tr>
   <tr>
@@ -63,7 +63,7 @@ Automated visual snapshots captured by the E2E verification workflow in [`othori
   </tr>
   <tr>
     <td valign="top" width="50%"><a href="./windows/05-windows-item-detail.png"><img src="./windows/05-windows-item-detail.png" alt="Synced Team Cloud item opened in Review pane with per-frame screenshot note and voice player" width="460" /></a><br /><strong>Synced Team Cloud item opened in Review pane with per-frame screenshot note and voice player</strong><br /><sub><code>05-windows-item-detail.png</code> · 1008×681 · 53 KB</sub></td>
-    <td valign="top" width="50%"><a href="./windows/06-windows-settings-account-mcp.png"><img src="./windows/06-windows-settings-account-mcp.png" alt="Settings -&gt; Account showing quota and newly minted MCP token" width="460" /></a><br /><strong>Settings -&gt; Account showing quota and newly minted MCP token</strong><br /><sub><code>06-windows-settings-account-mcp.png</code> · 1008×681 · 59 KB</sub></td>
+    <td valign="top" width="50%"><a href="./windows/06-windows-settings-account-mcp.png"><img src="./windows/06-windows-settings-account-mcp.png" alt="Settings -&gt; Account showing quota and newly minted MCP token" width="460" /></a><br /><strong>Settings -&gt; Account showing quota and newly minted MCP token</strong><br /><sub><code>06-windows-settings-account-mcp.png</code> · 1008×681 · 60 KB</sub></td>
   </tr>
 </table>
 
