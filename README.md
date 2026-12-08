@@ -6,11 +6,11 @@ Automated visual snapshots captured by the E2E verification workflow in [`othori
 
 | Field | Value |
 | :--- | :--- |
-| **Source Commit** | [`777c495`](https://github.com/othorizon/yapper/commit/777c495d1472b84a50bd4bf72ea1094fdbc379d3) (`777c495d1472b84a50bd4bf72ea1094fdbc379d3`) |
-| **Ref / PR** | [PR #30](https://github.com/othorizon/yapper/pull/30) (`cursor/go-sql-acl-parity-test-e2b8`) |
-| **Workflow Run** | [#58 (`48015906003`)](https://github.com/othorizon/yapper/actions/runs/48015906003/attempts/1) |
+| **Source Commit** | [`af15ab4`](https://github.com/othorizon/yapper/commit/af15ab4b55dc0226d8ab32d2cf59b03259692fbe) (`af15ab4b55dc0226d8ab32d2cf59b03259692fbe`) |
+| **Ref / PR** | [PR #31](https://github.com/othorizon/yapper/pull/31) (`cursor/python-tests-and-ruff-ci-e2b8`) |
+| **Workflow Run** | [#60 (`48018260507`)](https://github.com/othorizon/yapper/actions/runs/48018260507/attempts/1) |
 | **Event / Actor** | `pull_request` by `othorizon` |
-| **Captured At (UTC)** | `2026-12-08 08:13:19 UTC` |
+| **Captured At (UTC)** | `2026-12-08 08:29:43 UTC` |
 | **Total Screenshots** | 20 |
 
 ## Platform Overview
@@ -35,7 +35,7 @@ Automated visual snapshots captured by the E2E verification workflow in [`othori
     <td valign="top" width="50%"><a href="./admin/04-admin-share-acl.png"><img src="./admin/04-admin-share-acl.png" alt="Project settings modal — invite-only visibility, daily report switch, and read-only teammate ACL" width="460" /></a><br /><strong>Project settings modal — invite-only visibility, daily report switch, and read-only teammate ACL</strong><br /><sub><code>04-admin-share-acl.png</code> · 1440×900 · 109 KB</sub></td>
   </tr>
   <tr>
-    <td valign="top" width="50%"><a href="./admin/05-admin-mcp-token.png"><img src="./admin/05-admin-mcp-token.png" alt="Streamable HTTP MCP personal token generated" width="460" /></a><br /><strong>Streamable HTTP MCP personal token generated</strong><br /><sub><code>05-admin-mcp-token.png</code> · 1440×900 · 86 KB</sub></td>
+    <td valign="top" width="50%"><a href="./admin/05-admin-mcp-token.png"><img src="./admin/05-admin-mcp-token.png" alt="Streamable HTTP MCP personal token generated" width="460" /></a><br /><strong>Streamable HTTP MCP personal token generated</strong><br /><sub><code>05-admin-mcp-token.png</code> · 1440×900 · 87 KB</sub></td>
     <td valign="top" width="50%"><a href="./admin/06-admin-members.png"><img src="./admin/06-admin-members.png" alt="Admin view — Team members and quota controls" width="460" /></a><br /><strong>Admin view — Team members and quota controls</strong><br /><sub><code>06-admin-members.png</code> · 1440×900 · 68 KB</sub></td>
   </tr>
   <tr>
@@ -62,8 +62,8 @@ Automated visual snapshots captured by the E2E verification workflow in [`othori
     <td valign="top" width="50%"><a href="./windows/04-windows-project-created.png"><img src="./windows/04-windows-project-created.png" alt="Cloud project created and listed in sidebar" width="460" /></a><br /><strong>Cloud project created and listed in sidebar</strong><br /><sub><code>04-windows-project-created.png</code> · 1008×681 · 47 KB</sub></td>
   </tr>
   <tr>
-    <td valign="top" width="50%"><a href="./windows/05-windows-item-detail.png"><img src="./windows/05-windows-item-detail.png" alt="Synced Team Cloud item opened in Review pane with per-frame screenshot note and voice player" width="460" /></a><br /><strong>Synced Team Cloud item opened in Review pane with per-frame screenshot note and voice player</strong><br /><sub><code>05-windows-item-detail.png</code> · 1008×681 · 53 KB</sub></td>
-    <td valign="top" width="50%"><a href="./windows/06-windows-settings-account-mcp.png"><img src="./windows/06-windows-settings-account-mcp.png" alt="Settings -&gt; Account showing quota and newly minted MCP token" width="460" /></a><br /><strong>Settings -&gt; Account showing quota and newly minted MCP token</strong><br /><sub><code>06-windows-settings-account-mcp.png</code> · 1008×681 · 59 KB</sub></td>
+    <td valign="top" width="50%"><a href="./windows/05-windows-item-detail.png"><img src="./windows/05-windows-item-detail.png" alt="Synced Team Cloud item opened in Review pane with per-frame screenshot note and voice player" width="460" /></a><br /><strong>Synced Team Cloud item opened in Review pane with per-frame screenshot note and voice player</strong><br /><sub><code>05-windows-item-detail.png</code> · 1008×681 · 50 KB</sub></td>
+    <td valign="top" width="50%"><a href="./windows/06-windows-settings-account-mcp.png"><img src="./windows/06-windows-settings-account-mcp.png" alt="Settings -&gt; Account showing quota and newly minted MCP token" width="460" /></a><br /><strong>Settings -&gt; Account showing quota and newly minted MCP token</strong><br /><sub><code>06-windows-settings-account-mcp.png</code> · 1008×681 · 60 KB</sub></td>
   </tr>
 </table>
 
@@ -81,7 +81,7 @@ Automated visual snapshots captured by the E2E verification workflow in [`othori
     <td valign="top" width="50%"><a href="./macos/03-macos-settings-account.png"><img src="./macos/03-macos-settings-account.png" alt="macOS Yapper.app Settings -&gt; Account pane" width="460" /></a><br /><strong>macOS Yapper.app Settings -&gt; Account pane</strong><br /><sub><code>03-macos-settings-account.png</code> · 860×620 · 73 KB</sub></td>
   </tr>
   <tr>
-    <td valign="top" width="50%"><a href="./macos/04-macos-after-snap.png"><img src="./macos/04-macos-after-snap.png" alt="macOS Yapper.app main window after fixture Snap capture" width="460" /></a><br /><strong>macOS Yapper.app main window after fixture Snap capture</strong><br /><sub><code>04-macos-after-snap.png</code> · 1320×684 · 56 KB</sub></td>
+    <td valign="top" width="50%"><a href="./macos/04-macos-after-snap.png"><img src="./macos/04-macos-after-snap.png" alt="macOS Yapper.app main window after fixture Snap capture" width="460" /></a><br /><strong>macOS Yapper.app main window after fixture Snap capture</strong><br /><sub><code>04-macos-after-snap.png</code> · 1320×684 · 57 KB</sub></td>
     <td width="50%"></td>
   </tr>
 </table>
