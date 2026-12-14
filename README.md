@@ -6,19 +6,19 @@ Automated visual snapshots captured by the E2E verification workflow in [`othori
 
 | Field | Value |
 | :--- | :--- |
-| **Source Commit** | [`a6237ed`](https://github.com/othorizon/yapper/commit/a6237ed161b7d94c28a2c8d44b8acfb33dd86610) (`a6237ed161b7d94c28a2c8d44b8acfb33dd86610`) |
-| **Ref / PR** | [PR #37](https://github.com/othorizon/yapper/pull/37) (`dev`) |
-| **Workflow Run** | [#72 (`49266642552`)](https://github.com/othorizon/yapper/actions/runs/49266642552/attempts/1) |
-| **Event / Actor** | `pull_request` by `othorizon` |
-| **Captured At (UTC)** | `2026-12-14 10:48:45 UTC` |
-| **Total Screenshots** | 20 |
+| **Source Commit** | [`1ed16a7`](https://github.com/othorizon/yapper/commit/1ed16a7d763adb500166e33b80c2971c02142184) (`1ed16a7d763adb500166e33b80c2971c02142184`) |
+| **Ref / PR** | `main` |
+| **Workflow Run** | [#73 (`49275772672`)](https://github.com/othorizon/yapper/actions/runs/49275772672/attempts/1) |
+| **Event / Actor** | `push` by `othorizon` |
+| **Captured At (UTC)** | `2026-12-14 11:39:25 UTC` |
+| **Total Screenshots** | 17 |
 
 ## Platform Overview
 
 | Platform | Job Result | Manifest | Screenshots |
 | :--- | :--- | :--- | ---: |
 | [Admin & Cloud API (Ubuntu)](#admin--cloud-api-ubuntu) | ✅ Passed | `present` | 9 |
-| [Desktop (Windows)](#desktop-windows) | ✅ Passed | `present` | 6 |
+| [Desktop (Windows)](#desktop-windows) | ❌ Failed | `missing` | 3 |
 | [Desktop (macOS)](#desktop-macos) | ✅ Passed | `present` | 5 |
 
 ## Admin & Cloud API (Ubuntu)
@@ -50,20 +50,16 @@ Automated visual snapshots captured by the E2E verification workflow in [`othori
 
 ## Desktop (Windows)
 
-**Status:** ✅ Passed · **Screenshots:** 6
+**Status:** ❌ Failed · **Screenshots:** 3 · *(partial capture: `manifest.json` was not written before the job ended)*
 
 <table>
   <tr>
-    <td valign="top" width="50%"><a href="./windows/01-windows-login-gate.png"><img src="./windows/01-windows-login-gate.png" alt="Windows Yapper signed-out Team Cloud Login Gate" width="460" /></a><br /><strong>Windows Yapper signed-out Team Cloud Login Gate</strong><br /><sub><code>01-windows-login-gate.png</code> · 420×580 · 32 KB</sub></td>
-    <td valign="top" width="50%"><a href="./windows/02-windows-workspace.png"><img src="./windows/02-windows-workspace.png" alt="Windows Yapper signed-in Team Cloud workspace" width="460" /></a><br /><strong>Windows Yapper signed-in Team Cloud workspace</strong><br /><sub><code>02-windows-workspace.png</code> · 1008×681 · 54 KB</sub></td>
+    <td valign="top" width="50%"><a href="./windows/01-windows-login-gate.png"><img src="./windows/01-windows-login-gate.png" alt="01 windows login gate" width="460" /></a><br /><strong>01 windows login gate</strong><br /><sub><code>01-windows-login-gate.png</code> · 420×580 · 32 KB · unlisted</sub></td>
+    <td valign="top" width="50%"><a href="./windows/02-windows-workspace.png"><img src="./windows/02-windows-workspace.png" alt="02 windows workspace" width="460" /></a><br /><strong>02 windows workspace</strong><br /><sub><code>02-windows-workspace.png</code> · 880×600 · 86 KB · unlisted</sub></td>
   </tr>
   <tr>
-    <td valign="top" width="50%"><a href="./windows/03-windows-new-project-modal.png"><img src="./windows/03-windows-new-project-modal.png" alt="Centered New Cloud Project modal sheet" width="460" /></a><br /><strong>Centered New Cloud Project modal sheet</strong><br /><sub><code>03-windows-new-project-modal.png</code> · 1008×681 · 60 KB</sub></td>
-    <td valign="top" width="50%"><a href="./windows/04-windows-project-created.png"><img src="./windows/04-windows-project-created.png" alt="Cloud project created and listed in sidebar" width="460" /></a><br /><strong>Cloud project created and listed in sidebar</strong><br /><sub><code>04-windows-project-created.png</code> · 1008×681 · 47 KB</sub></td>
-  </tr>
-  <tr>
-    <td valign="top" width="50%"><a href="./windows/05-windows-item-detail.png"><img src="./windows/05-windows-item-detail.png" alt="Synced Team Cloud item opened in Review pane with per-frame screenshot note and voice player" width="460" /></a><br /><strong>Synced Team Cloud item opened in Review pane with per-frame screenshot note and voice player</strong><br /><sub><code>05-windows-item-detail.png</code> · 1008×681 · 53 KB</sub></td>
-    <td valign="top" width="50%"><a href="./windows/06-windows-settings-account-mcp.png"><img src="./windows/06-windows-settings-account-mcp.png" alt="Settings -&gt; Account showing quota and newly minted MCP token" width="460" /></a><br /><strong>Settings -&gt; Account showing quota and newly minted MCP token</strong><br /><sub><code>06-windows-settings-account-mcp.png</code> · 1008×681 · 59 KB</sub></td>
+    <td valign="top" width="50%"><a href="./windows/99-failure-state.png"><img src="./windows/99-failure-state.png" alt="99 failure state" width="460" /></a><br /><strong>99 failure state</strong><br /><sub><code>99-failure-state.png</code> · 880×600 · 86 KB · unlisted</sub></td>
+    <td width="50%"></td>
   </tr>
 </table>
 
@@ -81,7 +77,7 @@ Automated visual snapshots captured by the E2E verification workflow in [`othori
     <td valign="top" width="50%"><a href="./macos/03-macos-settings-account.png"><img src="./macos/03-macos-settings-account.png" alt="macOS Yapper.app Settings -&gt; Account pane" width="460" /></a><br /><strong>macOS Yapper.app Settings -&gt; Account pane</strong><br /><sub><code>03-macos-settings-account.png</code> · 860×620 · 73 KB</sub></td>
   </tr>
   <tr>
-    <td valign="top" width="50%"><a href="./macos/04-macos-after-snap.png"><img src="./macos/04-macos-after-snap.png" alt="macOS Yapper.app main window after fixture Snap capture" width="460" /></a><br /><strong>macOS Yapper.app main window after fixture Snap capture</strong><br /><sub><code>04-macos-after-snap.png</code> · 1320×684 · 57 KB</sub></td>
+    <td valign="top" width="50%"><a href="./macos/04-macos-after-snap.png"><img src="./macos/04-macos-after-snap.png" alt="macOS Yapper.app main window after fixture Snap capture" width="460" /></a><br /><strong>macOS Yapper.app main window after fixture Snap capture</strong><br /><sub><code>04-macos-after-snap.png</code> · 1320×684 · 56 KB</sub></td>
     <td width="50%"></td>
   </tr>
 </table>
