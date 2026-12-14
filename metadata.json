@@ -7,9 +7,9 @@
   "actor": "othorizon",
   "run_id": "49275772672",
   "run_number": "73",
-  "run_attempt": "1",
-  "run_url": "https://github.com/othorizon/yapper/actions/runs/49275772672/attempts/1",
-  "generated_at": "2026-12-14 11:39:25 UTC",
+  "run_attempt": "2",
+  "run_url": "https://github.com/othorizon/yapper/actions/runs/49275772672/attempts/2",
+  "generated_at": "2026-12-14 11:46:01 UTC",
   "platforms": {
     "admin": {
       "label": "Admin & Cloud API (Ubuntu)",
@@ -93,7 +93,7 @@
     },
     "windows": {
       "label": "Desktop (Windows)",
-      "job_result": "failure",
+      "job_result": "success",
       "manifest_found": false,
       "manifest_ok": null,
       "screenshots": [

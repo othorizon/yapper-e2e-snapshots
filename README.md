@@ -8,9 +8,9 @@ Automated visual snapshots captured by the E2E verification workflow in [`othori
 | :--- | :--- |
 | **Source Commit** | [`1ed16a7`](https://github.com/othorizon/yapper/commit/1ed16a7d763adb500166e33b80c2971c02142184) (`1ed16a7d763adb500166e33b80c2971c02142184`) |
 | **Ref / PR** | `main` |
-| **Workflow Run** | [#73 (`49275772672`)](https://github.com/othorizon/yapper/actions/runs/49275772672/attempts/1) |
+| **Workflow Run** | [#73 (`49275772672`)](https://github.com/othorizon/yapper/actions/runs/49275772672/attempts/2) |
 | **Event / Actor** | `push` by `othorizon` |
-| **Captured At (UTC)** | `2026-12-14 11:39:25 UTC` |
+| **Captured At (UTC)** | `2026-12-14 11:46:01 UTC` |
 | **Total Screenshots** | 17 |
 
 ## Platform Overview
@@ -18,7 +18,7 @@ Automated visual snapshots captured by the E2E verification workflow in [`othori
 | Platform | Job Result | Manifest | Screenshots |
 | :--- | :--- | :--- | ---: |
 | [Admin & Cloud API (Ubuntu)](#admin--cloud-api-ubuntu) | ✅ Passed | `present` | 9 |
-| [Desktop (Windows)](#desktop-windows) | ❌ Failed | `missing` | 3 |
+| [Desktop (Windows)](#desktop-windows) | ✅ Passed | `missing` | 3 |
 | [Desktop (macOS)](#desktop-macos) | ✅ Passed | `present` | 5 |
 
 ## Admin & Cloud API (Ubuntu)
@@ -50,7 +50,7 @@ Automated visual snapshots captured by the E2E verification workflow in [`othori
 
 ## Desktop (Windows)
 
-**Status:** ❌ Failed · **Screenshots:** 3 · *(partial capture: `manifest.json` was not written before the job ended)*
+**Status:** ✅ Passed · **Screenshots:** 3 · *(partial capture: `manifest.json` was not written before the job ended)*
 
 <table>
   <tr>
