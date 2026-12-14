@@ -6,11 +6,11 @@ Automated visual snapshots captured by the E2E verification workflow in [`othori
 
 | Field | Value |
 | :--- | :--- |
-| **Source Commit** | [`6c3ba5e`](https://github.com/othorizon/yapper/commit/6c3ba5e775c5f4ba37637ba1b9aa4b4eb582526d) (`6c3ba5e775c5f4ba37637ba1b9aa4b4eb582526d`) |
-| **Ref / PR** | `main` |
-| **Workflow Run** | [#69 (`48792270694`)](https://github.com/othorizon/yapper/actions/runs/48792270694/attempts/1) |
-| **Event / Actor** | `push` by `othorizon` |
-| **Captured At (UTC)** | `2026-12-11 13:40:34 UTC` |
+| **Source Commit** | [`c694df9`](https://github.com/othorizon/yapper/commit/c694df998c89d78e8a8b869283d580a25e66ff8b) (`c694df998c89d78e8a8b869283d580a25e66ff8b`) |
+| **Ref / PR** | [PR #36](https://github.com/othorizon/yapper/pull/36) (`dev`) |
+| **Workflow Run** | [#70 (`49259771595`)](https://github.com/othorizon/yapper/actions/runs/49259771595/attempts/1) |
+| **Event / Actor** | `pull_request` by `othorizon` |
+| **Captured At (UTC)** | `2026-12-14 10:09:35 UTC` |
 | **Total Screenshots** | 20 |
 
 ## Platform Overview
@@ -31,16 +31,16 @@ Automated visual snapshots captured by the E2E verification workflow in [`othori
     <td valign="top" width="50%"><a href="./admin/02-admin-overview-oidc.png"><img src="./admin/02-admin-overview-oidc.png" alt="Signed in via Mock OIDC — Overview &amp; Quota dashboard" width="460" /></a><br /><strong>Signed in via Mock OIDC — Overview &amp; Quota dashboard</strong><br /><sub><code>02-admin-overview-oidc.png</code> · 1440×900 · 75 KB</sub></td>
   </tr>
   <tr>
-    <td valign="top" width="50%"><a href="./admin/03-admin-projects-items.png"><img src="./admin/03-admin-projects-items.png" alt="Created Team Cloud project and project-shared item" width="460" /></a><br /><strong>Created Team Cloud project and project-shared item</strong><br /><sub><code>03-admin-projects-items.png</code> · 1440×900 · 90 KB</sub></td>
+    <td valign="top" width="50%"><a href="./admin/03-admin-projects-items.png"><img src="./admin/03-admin-projects-items.png" alt="Created Team Cloud project and project-shared item" width="460" /></a><br /><strong>Created Team Cloud project and project-shared item</strong><br /><sub><code>03-admin-projects-items.png</code> · 1440×900 · 89 KB</sub></td>
     <td valign="top" width="50%"><a href="./admin/04-admin-share-acl.png"><img src="./admin/04-admin-share-acl.png" alt="Project settings modal — invite-only visibility, daily report switch, and read-only teammate ACL" width="460" /></a><br /><strong>Project settings modal — invite-only visibility, daily report switch, and read-only teammate ACL</strong><br /><sub><code>04-admin-share-acl.png</code> · 1440×900 · 111 KB</sub></td>
   </tr>
   <tr>
-    <td valign="top" width="50%"><a href="./admin/05-admin-mcp-token.png"><img src="./admin/05-admin-mcp-token.png" alt="Streamable HTTP MCP personal token generated" width="460" /></a><br /><strong>Streamable HTTP MCP personal token generated</strong><br /><sub><code>05-admin-mcp-token.png</code> · 1440×900 · 86 KB</sub></td>
+    <td valign="top" width="50%"><a href="./admin/05-admin-mcp-token.png"><img src="./admin/05-admin-mcp-token.png" alt="Streamable HTTP MCP personal token generated" width="460" /></a><br /><strong>Streamable HTTP MCP personal token generated</strong><br /><sub><code>05-admin-mcp-token.png</code> · 1440×900 · 85 KB</sub></td>
     <td valign="top" width="50%"><a href="./admin/06-admin-members.png"><img src="./admin/06-admin-members.png" alt="Admin view — Team members and quota controls" width="460" /></a><br /><strong>Admin view — Team members and quota controls</strong><br /><sub><code>06-admin-members.png</code> · 1440×900 · 68 KB</sub></td>
   </tr>
   <tr>
     <td valign="top" width="50%"><a href="./admin/07-admin-models.png"><img src="./admin/07-admin-models.png" alt="Admin view — Bailian model catalog and proxy settings" width="460" /></a><br /><strong>Admin view — Bailian model catalog and proxy settings</strong><br /><sub><code>07-admin-models.png</code> · 1440×900 · 71 KB</sub></td>
-    <td valign="top" width="50%"><a href="./admin/08-admin-all-projects.png"><img src="./admin/08-admin-all-projects.png" alt="Admin console — All projects (including private) with reports, overview, and notes" width="460" /></a><br /><strong>Admin console — All projects (including private) with reports, overview, and notes</strong><br /><sub><code>08-admin-all-projects.png</code> · 1440×900 · 86 KB</sub></td>
+    <td valign="top" width="50%"><a href="./admin/08-admin-all-projects.png"><img src="./admin/08-admin-all-projects.png" alt="Admin console — All projects (including private) with reports, overview, and notes" width="460" /></a><br /><strong>Admin console — All projects (including private) with reports, overview, and notes</strong><br /><sub><code>08-admin-all-projects.png</code> · 1440×900 · 87 KB</sub></td>
   </tr>
   <tr>
     <td valign="top" width="50%"><a href="./admin/09-admin-usage-assets.png"><img src="./admin/09-admin-usage-assets.png" alt="Admin view — Usage ledger and archived voice assets" width="460" /></a><br /><strong>Admin view — Usage ledger and archived voice assets</strong><br /><sub><code>09-admin-usage-assets.png</code> · 1440×900 · 94 KB</sub></td>
